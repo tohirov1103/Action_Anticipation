@@ -1,0 +1,317 @@
+{
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 0,
+  "bootstrap_unit": "subject",
+  "comparison": "single-stage minus regular prefix observations on each frozen model",
+  "runs": [
+    {
+      "bundle": "folds/50salads/split1/tuning/test.bundle",
+      "dataset": "50salads",
+      "difference_points": 0.20138589806069973,
+      "ground_truth_sha256": "6690c55487f312bb4a03dd1a6e6fbda4682b0b9677599c6c5861e907d426322c",
+      "mapping_sha256": "d9896add0c02ba39649eb1745a8082c294d37b758961d4c4f425526630c549f7",
+      "method": "B0_e10",
+      "model_sha256": "725b808b7675f3a118ce7b2d82f8e489013fb32ef35d13e50460331ffb9c9161",
+      "paired_ci95": [
+        -9.865521226859489,
+        3.310975448239734
+      ],
+      "phase": "tuning",
+      "regular_moc": 14.310199057335893,
+      "regular_segmenter": {
+        "directory": "labels/50salads/mstcn/split1/tuning",
+        "epochs": 50,
+        "labels_sha256": "900b5e310b9a31d2a65cefbc1d24b2e007250f7a51f196059f62aec25f3f1f18",
+        "lr": 0.0005,
+        "model_sha256": "54f1c64a0f1c6dc213a396b3ee17c00eb62f83514af0146d0c62b71b5a5323f9",
+        "prefix_frame_accuracy_pct": {
+          "0.2": 66.97792869269949,
+          "0.3": 69.8678472753903
+        },
+        "sample_rate": 2,
+        "seed": 1538574472,
+        "stages": 4
+      },
+      "regular_source": "prefix:labels/50salads/mstcn/split1/tuning",
+      "run_dir": "runs/benchmark/50salads/split1/tuning/B0_e10/seed0",
+      "seed": 0,
+      "single_stage_moc": 14.511584955396593,
+      "single_stage_segmenter": {
+        "directory": "labels/stages1/50salads/mstcn/split1/tuning",
+        "epochs": 50,
+        "labels_sha256": "0ff3ed98fbd41780c3ccac6613189f6e7738f2b046473d8e2ff67886611c1d56",
+        "lr": 0.0005,
+        "model_sha256": "531ac5e44e4245917c39593a000b19248781392bc3d54f8a6f53ef16e72ca7df",
+        "prefix_frame_accuracy_pct": {
+          "0.2": 72.70548287226606,
+          "0.3": 74.58140541260278
+        },
+        "sample_rate": 2,
+        "seed": 1538574472,
+        "stages": 1
+      },
+      "single_stage_source": "prefix:labels/stages1/50salads/mstcn/split1/tuning",
+      "split": 1,
+      "subjects": 5,
+      "test_bundle_sha256": "581a4ef95b53c5c0608dc148cdd49a9f695c1b5fdc0c5f03b48cbe890b2f2bf4",
+      "train_bundle_sha256": "e9bc75a7b1c7970db11a3231ba2d32bc87a61864f80a05ac08083680d3814cac",
+      "videos": 10,
+      "windows": [
+        {
+          "alpha": 0.2,
+          "beta": 0.1,
+          "regular_moc": 11.324156670878148,
+          "single_stage_moc": 18.312142558190082
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.2,
+          "regular_moc": 9.800284953718428,
+          "single_stage_moc": 17.522079039683966
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.3,
+          "regular_moc": 16.221950244372714,
+          "single_stage_moc": 13.416357031081057
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.5,
+          "regular_moc": 17.26392243527562,
+          "single_stage_moc": 9.855158499058344
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.1,
+          "regular_moc": 13.285806548719211,
+          "single_stage_moc": 22.43425954195597
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.2,
+          "regular_moc": 16.88889492687588,
+          "single_stage_moc": 12.600264024959262
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.3,
+          "regular_moc": 13.885094387653577,
+          "single_stage_moc": 14.179479416403865
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.5,
+          "regular_moc": 15.811482291193569,
+          "single_stage_moc": 7.772939531840192
+        }
+      ]
+    },
+    {
+      "bundle": "folds/50salads/split1/tuning/test.bundle",
+      "dataset": "50salads",
+      "difference_points": 1.2188281533710459,
+      "ground_truth_sha256": "6690c55487f312bb4a03dd1a6e6fbda4682b0b9677599c6c5861e907d426322c",
+      "mapping_sha256": "d9896add0c02ba39649eb1745a8082c294d37b758961d4c4f425526630c549f7",
+      "method": "B1_p0.5_e10",
+      "model_sha256": "88ed766a254568dc33f855ad9d798c9c58aa002ec8fef096ec25820298523e85",
+      "paired_ci95": [
+        -2.8187462861020602,
+        3.796596258659285
+      ],
+      "phase": "tuning",
+      "regular_moc": 13.626390533684582,
+      "regular_segmenter": {
+        "directory": "labels/50salads/mstcn/split1/tuning",
+        "epochs": 50,
+        "labels_sha256": "900b5e310b9a31d2a65cefbc1d24b2e007250f7a51f196059f62aec25f3f1f18",
+        "lr": 0.0005,
+        "model_sha256": "54f1c64a0f1c6dc213a396b3ee17c00eb62f83514af0146d0c62b71b5a5323f9",
+        "prefix_frame_accuracy_pct": {
+          "0.2": 66.97792869269949,
+          "0.3": 69.8678472753903
+        },
+        "sample_rate": 2,
+        "seed": 1538574472,
+        "stages": 4
+      },
+      "regular_source": "prefix:labels/50salads/mstcn/split1/tuning",
+      "run_dir": "runs/benchmark/50salads/split1/tuning/B1_p0.5_e10/seed0",
+      "seed": 0,
+      "single_stage_moc": 14.845218687055624,
+      "single_stage_segmenter": {
+        "directory": "labels/stages1/50salads/mstcn/split1/tuning",
+        "epochs": 50,
+        "labels_sha256": "0ff3ed98fbd41780c3ccac6613189f6e7738f2b046473d8e2ff67886611c1d56",
+        "lr": 0.0005,
+        "model_sha256": "531ac5e44e4245917c39593a000b19248781392bc3d54f8a6f53ef16e72ca7df",
+        "prefix_frame_accuracy_pct": {
+          "0.2": 72.70548287226606,
+          "0.3": 74.58140541260278
+        },
+        "sample_rate": 2,
+        "seed": 1538574472,
+        "stages": 1
+      },
+      "single_stage_source": "prefix:labels/stages1/50salads/mstcn/split1/tuning",
+      "split": 1,
+      "subjects": 5,
+      "test_bundle_sha256": "581a4ef95b53c5c0608dc148cdd49a9f695c1b5fdc0c5f03b48cbe890b2f2bf4",
+      "train_bundle_sha256": "e9bc75a7b1c7970db11a3231ba2d32bc87a61864f80a05ac08083680d3814cac",
+      "videos": 10,
+      "windows": [
+        {
+          "alpha": 0.2,
+          "beta": 0.1,
+          "regular_moc": 5.7273437302415,
+          "single_stage_moc": 18.689180741517404
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.2,
+          "regular_moc": 5.327091057198393,
+          "single_stage_moc": 17.878034665088894
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.3,
+          "regular_moc": 12.184578986600014,
+          "single_stage_moc": 22.204770316700515
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.5,
+          "regular_moc": 12.716513271222077,
+          "single_stage_moc": 12.187966061155597
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.1,
+          "regular_moc": 17.01285693034543,
+          "single_stage_moc": 21.99781861084006
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.2,
+          "regular_moc": 19.656769705614487,
+          "single_stage_moc": 12.254162346436933
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.3,
+          "regular_moc": 20.98918605747704,
+          "single_stage_moc": 9.54231898872851
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.5,
+          "regular_moc": 15.396784530777719,
+          "single_stage_moc": 4.007497765977093
+        }
+      ]
+    },
+    {
+      "bundle": "folds/50salads/split1/tuning/test.bundle",
+      "dataset": "50salads",
+      "difference_points": -0.020217073658233886,
+      "ground_truth_sha256": "6690c55487f312bb4a03dd1a6e6fbda4682b0b9677599c6c5861e907d426322c",
+      "mapping_sha256": "d9896add0c02ba39649eb1745a8082c294d37b758961d4c4f425526630c549f7",
+      "method": "proposed_p1_e10",
+      "model_sha256": "81a3c213c616d8883567c9a6e206dc6666cdd27e4fa4a1f632d3d0be4b3117b6",
+      "paired_ci95": [
+        -3.5111029272432415,
+        3.1818198869339405
+      ],
+      "phase": "tuning",
+      "regular_moc": 16.02029252644172,
+      "regular_segmenter": {
+        "directory": "labels/50salads/mstcn/split1/tuning",
+        "epochs": 50,
+        "labels_sha256": "900b5e310b9a31d2a65cefbc1d24b2e007250f7a51f196059f62aec25f3f1f18",
+        "lr": 0.0005,
+        "model_sha256": "54f1c64a0f1c6dc213a396b3ee17c00eb62f83514af0146d0c62b71b5a5323f9",
+        "prefix_frame_accuracy_pct": {
+          "0.2": 66.97792869269949,
+          "0.3": 69.8678472753903
+        },
+        "sample_rate": 2,
+        "seed": 1538574472,
+        "stages": 4
+      },
+      "regular_source": "prefix:labels/50salads/mstcn/split1/tuning",
+      "run_dir": "runs/benchmark/50salads/split1/tuning/proposed_p1_e10/seed0",
+      "seed": 0,
+      "single_stage_moc": 16.00007545278349,
+      "single_stage_segmenter": {
+        "directory": "labels/stages1/50salads/mstcn/split1/tuning",
+        "epochs": 50,
+        "labels_sha256": "0ff3ed98fbd41780c3ccac6613189f6e7738f2b046473d8e2ff67886611c1d56",
+        "lr": 0.0005,
+        "model_sha256": "531ac5e44e4245917c39593a000b19248781392bc3d54f8a6f53ef16e72ca7df",
+        "prefix_frame_accuracy_pct": {
+          "0.2": 72.70548287226606,
+          "0.3": 74.58140541260278
+        },
+        "sample_rate": 2,
+        "seed": 1538574472,
+        "stages": 1
+      },
+      "single_stage_source": "prefix:labels/stages1/50salads/mstcn/split1/tuning",
+      "split": 1,
+      "subjects": 5,
+      "test_bundle_sha256": "581a4ef95b53c5c0608dc148cdd49a9f695c1b5fdc0c5f03b48cbe890b2f2bf4",
+      "train_bundle_sha256": "e9bc75a7b1c7970db11a3231ba2d32bc87a61864f80a05ac08083680d3814cac",
+      "videos": 10,
+      "windows": [
+        {
+          "alpha": 0.2,
+          "beta": 0.1,
+          "regular_moc": 18.366308085965745,
+          "single_stage_moc": 21.333452014889524
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.2,
+          "regular_moc": 18.3146498813514,
+          "single_stage_moc": 21.24881866227458
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.3,
+          "regular_moc": 11.759155382926814,
+          "single_stage_moc": 20.325076494350093
+        },
+        {
+          "alpha": 0.2,
+          "beta": 0.5,
+          "regular_moc": 15.236609795575868,
+          "single_stage_moc": 11.71479668765021
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.1,
+          "regular_moc": 18.272363148876245,
+          "single_stage_moc": 21.665182714322835
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.2,
+          "regular_moc": 17.698037954442018,
+          "single_stage_moc": 14.708679645811026
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.3,
+          "regular_moc": 16.63941236055977,
+          "single_stage_moc": 9.67295145869383
+        },
+        {
+          "alpha": 0.3,
+          "beta": 0.5,
+          "regular_moc": 11.87580360183593,
+          "single_stage_moc": 7.331645944275833
+        }
+      ]
+    }
+  ]
+}

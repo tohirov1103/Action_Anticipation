@@ -1,0 +1,49 @@
+{
+  "corruption_profile_sha256": "56f233a39469e9c99ac83a256880fa5247faa581a5011ecc883d9cd53c324d03",
+  "dataset": "50salads",
+  "max_csv_rounding_error_points": 4.9890672858765583e-05,
+  "n_models": 25,
+  "n_paired_reports": 7,
+  "n_score_rows": 400,
+  "seed0_replay": {
+    "B0": {
+      "same_gt_predictions": true,
+      "same_mstcn_predictions": true,
+      "same_weights": true
+    },
+    "B1": {
+      "same_gt_predictions": true,
+      "same_mstcn_predictions": true,
+      "same_weights": true
+    },
+    "B2": {
+      "same_gt_predictions": true,
+      "same_mstcn_predictions": true,
+      "same_weights": true
+    },
+    "in_sample": {
+      "same_gt_predictions": true,
+      "same_mstcn_predictions": true,
+      "same_weights": true
+    },
+    "proposed": {
+      "same_gt_predictions": true,
+      "same_mstcn_predictions": true,
+      "same_weights": true
+    }
+  },
+  "selection_seeds": [
+    0
+  ],
+  "selection_sha256": "6f46ff2e113ba7e3cfe967722e90967c76110591af9a579bd430748cae17e979",
+  "split": 1,
+  "test_subjects": 5,
+  "test_videos": 10,
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

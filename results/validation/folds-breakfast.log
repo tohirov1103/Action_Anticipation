@@ -1,0 +1,4 @@
+split 1: 1460 training videos -> folds of [374, 374, 361, 351] videos; isolated tuning folds written; no leakage
+split 2: 1261 training videos -> folds of [319, 309, 316, 317] videos; isolated tuning folds written; no leakage
+split 3: 1279 training videos -> folds of [314, 322, 322, 321] videos; isolated tuning folds written; no leakage
+split 4: 1136 training videos -> folds of [286, 286, 285, 279] videos; isolated tuning folds written; no leakage

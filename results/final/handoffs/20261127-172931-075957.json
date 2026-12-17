@@ -1,0 +1,8 @@
+{
+  "checkpoint": "models/mstcn/breakfast/split2/fold2/checkpoint.pt",
+  "checkpoint_sha256": "cce5aaffceee167996b2a4c08ba15fac943da595a39fa710167e5f45addf272a",
+  "completed_epochs": 46,
+  "from_device": "cpu",
+  "requested_at": "2026-11-27T17:29:31.075957+05:00",
+  "to_device": "cuda"
+}

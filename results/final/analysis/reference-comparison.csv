@@ -1,0 +1,49 @@
+dataset,origin,method,inputs,splits,seeds,alpha,moc_beta_0.1,moc_beta_0.2,moc_beta_0.3,moc_beta_0.5,source_url
+50salads,Local,B0,GT labels,"1,2,3,4,5","0,1,2,3,4",0.2,32.1813,23.7725,21.025648000000007,15.052171999999999,
+50salads,Local,B0,GT labels,"1,2,3,4,5","0,1,2,3,4",0.3,30.823104,19.730151999999997,17.040091999999998,12.411836,
+50salads,Local,B0,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.2,20.576968,16.224736,14.455763999999999,12.08676,
+50salads,Local,B0,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.3,22.847472,17.024228,14.080592,11.1707,
+50salads,Local,B1,GT labels,"1,2,3,4,5","0,1,2,3,4",0.2,34.171516,26.536256,21.594103999999998,16.446444000000003,
+50salads,Local,B1,GT labels,"1,2,3,4,5","0,1,2,3,4",0.3,36.732240000000004,22.777384,18.973788000000003,13.664824000000001,
+50salads,Local,B1,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.2,22.880648,19.497211999999998,15.934076,13.434776,
+50salads,Local,B1,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.3,26.228244,17.4304,15.090243999999998,11.310124,
+50salads,Local,B2,GT labels,"1,2,3,4,5","0,1,2,3,4",0.2,32.1813,23.7725,21.025648000000007,15.052171999999999,
+50salads,Local,B2,GT labels,"1,2,3,4,5","0,1,2,3,4",0.3,30.823104,19.730151999999997,17.040091999999998,12.411836,
+50salads,Local,B2,Smoothed MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.2,20.884144,16.444948,14.360332,11.723144000000001,
+50salads,Local,B2,Smoothed MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.3,22.904936000000003,17.284319999999997,14.607371999999998,11.753227999999998,
+50salads,Local,in_sample,GT labels,"1,2,3,4,5","0,1,2,3,4",0.2,32.220072,24.729260000000004,21.524068,15.31832,
+50salads,Local,in_sample,GT labels,"1,2,3,4,5","0,1,2,3,4",0.3,29.754544,17.815708,15.475388,14.010792,
+50salads,Local,in_sample,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.2,22.651439999999997,18.090255999999997,15.91522,12.851452,
+50salads,Local,in_sample,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.3,20.6753,15.835056,14.93416,11.78968,
+50salads,Local,proposed,GT labels,"1,2,3,4,5","0,1,2,3,4",0.2,34.954468000000006,26.452499999999997,22.222127999999998,16.663676000000002,
+50salads,Local,proposed,GT labels,"1,2,3,4,5","0,1,2,3,4",0.3,32.147312,21.619735999999996,17.884772,14.668832,
+50salads,Local,proposed,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.2,25.065316000000003,20.309636,16.596932000000002,13.52338,
+50salads,Local,proposed,MS-TCN labels,"1,2,3,4,5","0,1,2,3,4",0.3,23.788456000000004,17.207431999999997,14.093848,12.096036000000002,
+breakfast,Local,B0,GT labels,"1,2,3,4","0,1,2,3,4",0.2,57.59303,47.522125,42.58511,38.23279,
+breakfast,Local,B0,GT labels,"1,2,3,4","0,1,2,3,4",0.3,60.327160000000006,49.27912,43.352070000000005,39.983465,
+breakfast,Local,B0,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.2,5.669544999999999,5.3825899999999995,5.315555,5.168755,
+breakfast,Local,B0,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.3,7.510724999999999,7.722015000000001,7.602645,7.367935,
+breakfast,Local,B1,GT labels,"1,2,3,4","0,1,2,3,4",0.2,61.087439999999994,50.289114999999995,45.76013,41.114765,
+breakfast,Local,B1,GT labels,"1,2,3,4","0,1,2,3,4",0.3,64.258415,52.69339,46.896724999999996,42.60453,
+breakfast,Local,B1,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.2,6.057575,6.386635,6.749195,6.3542749999999995,
+breakfast,Local,B1,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.3,8.330305,9.51945,8.727360000000001,9.555694999999998,
+breakfast,Local,B2,GT labels,"1,2,3,4","0,1,2,3,4",0.2,57.480830000000005,47.38689000000001,42.467675,38.06358,
+breakfast,Local,B2,GT labels,"1,2,3,4","0,1,2,3,4",0.3,60.411410000000004,49.36298,43.501065000000004,40.141985,
+breakfast,Local,B2,Smoothed MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.2,7.1467849999999995,6.668055,6.461805000000001,6.25334,
+breakfast,Local,B2,Smoothed MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.3,11.217665,10.503919999999999,9.618514999999999,9.369025,
+breakfast,Local,in_sample,GT labels,"1,2,3,4","0,1,2,3,4",0.2,58.41873499999999,46.447269999999996,41.653324999999995,36.54866,
+breakfast,Local,in_sample,GT labels,"1,2,3,4","0,1,2,3,4",0.3,63.55951,51.005845,43.578545,39.02947,
+breakfast,Local,in_sample,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.2,7.731415,9.378655,10.08971,9.722265,
+breakfast,Local,in_sample,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.3,9.409835,11.12704,11.601875000000001,11.44337,
+breakfast,Local,proposed,GT labels,"1,2,3,4","0,1,2,3,4",0.2,60.00285,47.91931000000001,42.04283,36.659055,
+breakfast,Local,proposed,GT labels,"1,2,3,4","0,1,2,3,4",0.3,63.96306499999999,51.239430000000006,43.265735,38.82465499999999,
+breakfast,Local,proposed,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.2,7.387655,8.208099999999998,8.700905,8.47294,
+breakfast,Local,proposed,MS-TCN labels,"1,2,3,4","0,1,2,3,4",0.3,9.298795,10.91104,10.57268,10.32077,
+50salads,Published,RNN (2018),GT labels,"1,2,3,4,5",,0.2,42.3,31.19,25.22,16.82,https://openaccess.thecvf.com/content_cvpr_2018/papers/Abu_Farha_When_Will_You_CVPR_2018_paper.pdf
+50salads,Published,RNN (2018),GT labels,"1,2,3,4,5",,0.3,44.19,29.51,19.96,10.38,https://openaccess.thecvf.com/content_cvpr_2018/papers/Abu_Farha_When_Will_You_CVPR_2018_paper.pdf
+50salads,Published,FUTR (2022),I3D features,"1,2,3,4,5",,0.2,39.55,27.54,23.31,17.77,https://openaccess.thecvf.com/content/CVPR2022/papers/Gong_Future_Transformer_for_Long-Term_Action_Anticipation_CVPR_2022_paper.pdf
+50salads,Published,FUTR (2022),I3D features,"1,2,3,4,5",,0.3,35.15,24.86,24.22,15.26,https://openaccess.thecvf.com/content/CVPR2022/papers/Gong_Future_Transformer_for_Long-Term_Action_Anticipation_CVPR_2022_paper.pdf
+breakfast,Published,RNN (2018),GT labels,"1,2,3,4",,0.2,60.35,50.44,45.28,40.42,https://openaccess.thecvf.com/content_cvpr_2018/papers/Abu_Farha_When_Will_You_CVPR_2018_paper.pdf
+breakfast,Published,RNN (2018),GT labels,"1,2,3,4",,0.3,61.45,50.25,44.9,41.75,https://openaccess.thecvf.com/content_cvpr_2018/papers/Abu_Farha_When_Will_You_CVPR_2018_paper.pdf
+breakfast,Published,FUTR (2022),I3D features,"1,2,3,4",,0.2,27.7,24.55,22.83,22.04,https://openaccess.thecvf.com/content/CVPR2022/papers/Gong_Future_Transformer_for_Long-Term_Action_Anticipation_CVPR_2022_paper.pdf
+breakfast,Published,FUTR (2022),I3D features,"1,2,3,4",,0.3,32.27,29.88,27.49,25.87,https://openaccess.thecvf.com/content/CVPR2022/papers/Gong_Future_Transformer_for_Long-Term_Action_Anticipation_CVPR_2022_paper.pdf

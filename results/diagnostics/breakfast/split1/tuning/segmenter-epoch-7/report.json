@@ -1,0 +1,33 @@
+{
+  "dataset": "breakfast",
+  "epoch": 7,
+  "labels_sha256": "cd700cd698f41516b9ea75e6cadaa1c13a03c41043e93f1618c84a6f5c6f5d3c",
+  "metrics": {
+    "obs0.2": {
+      "acc": 14.2208007356869,
+      "edit": 30.180650661458102,
+      "f1@10": 27.939233817701453,
+      "f1@25": 22.25891677675033,
+      "f1@50": 13.34214002642008
+    },
+    "obs0.3": {
+      "acc": 19.384830321330387,
+      "edit": 31.476596167095657,
+      "f1@10": 27.36614386154678,
+      "f1@25": 20.71389940508383,
+      "f1@50": 13.034072471606274
+    }
+  },
+  "model_sha256": "e9b5e1fb078bcfc6cc38462325527469b5194a1e73d7dcc757a6580c95c8a18b",
+  "phase": "tuning",
+  "scheduled_epochs": 50,
+  "split": 1,
+  "train_bundle_sha256": "ba884b6dba1c5c2f95f129f3fbf615bc6d5f821a6a3f82a3a7738a1d981e4b68",
+  "training_model_dir": "models/mstcn/breakfast/split1/tuning/full",
+  "training_videos": 1086,
+  "validation_bundle_sha256": "6a35a750cc97a222b578e7ec7c98470f6a1f317d87cefba64bd8a245806d31e1",
+  "validation_ground_truth_sha256": "5bbc15d0475b95a3534126e3eec7d530163c81e46c433987d411a6dc1f1987db",
+  "validation_prefixes": 748,
+  "validation_subjects": 10,
+  "validation_videos": 374
+}

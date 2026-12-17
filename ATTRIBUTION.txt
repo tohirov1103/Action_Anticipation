@@ -1,0 +1,25 @@
+Team Swift  |  Reproducibility materials for the action anticipation study
+
+Start with experiments/REPRODUCE.md. The verified report and aggregate tables
+are in results/final. The accompanying paper cites the source studies.
+
+The original MS-TCN model supplied the basis for segmentation/model.py.
+Source and terms: https://github.com/yabufarha/ms-tcn/blob/master/LICENSE
+The original anticipation implementation supplied reference code, including
+the evaluation transcriptions in tests/test_reference.py.
+Source and terms: https://github.com/yabufarha/anticipating-activities/blob/master/LICENSE
+The two upstream license texts, including their Commons Clause, are in third-party/.
+
+Breakfast: H. Kuehne, A. Arslan and T. Serre, CVPR 2014.
+Dataset card: https://huggingface.co/datasets/Serrelab/breakfast-actions
+50Salads: S. Stein and S. J. McKenna, UbiComp 2013.
+Dataset record: https://doi.org/10.15132/10000120
+Released MS-TCN features: Y. Abu Farha, Zenodo, 2020.
+Feature record: https://doi.org/10.5281/zenodo.3625992
+The package contains code and aggregate results. Obtain data from the providers.
+
+The review copy added the upstream notices and this attribution file. One test
+(tests/test_research.py) scopes its mocked subprocess to the release runner,
+so a first-time Matplotlib font lookup cannot be mistaken for a second test
+launch. Training code, scoring code, forecasts' aggregate tables and report
+match the 29 November archive byte for byte.

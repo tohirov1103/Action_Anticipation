@@ -1,0 +1,5 @@
+split 1: 40 training videos -> folds of [10, 10, 10, 10] videos; isolated tuning folds written; no leakage
+split 2: 40 training videos -> folds of [10, 10, 10, 10] videos; isolated tuning folds written; no leakage
+split 3: 40 training videos -> folds of [10, 10, 10, 10] videos; isolated tuning folds written; no leakage
+split 4: 40 training videos -> folds of [10, 10, 10, 10] videos; isolated tuning folds written; no leakage
+split 5: 40 training videos -> folds of [10, 10, 10, 10] videos; isolated tuning folds written; no leakage

@@ -1,0 +1,4 @@
+dataset,method,obs_source,splits,n_seeds,mean_moc,sd_moc
+50salads,B0,gt,1,1,20.267125,
+50salads,B0,mstcn,1,1,16.518362500000002,
+breakfast,B0,gt,"1,2,3,4",5,47.50457625,0.7807360249328376

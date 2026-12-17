@@ -1,0 +1,1054 @@
+{
+  "archive": "data/data.zip",
+  "archive_bytes": 7199350784,
+  "files": {
+    "P03_cam01_P03_cereals.npy": {
+      "bytes": 6815872,
+      "crc32": "8d71eb48",
+      "frames": 832
+    },
+    "P03_cam01_P03_coffee.npy": {
+      "bytes": 7512192,
+      "crc32": "c4372e69",
+      "frames": 917
+    },
+    "P03_cam01_P03_friedegg.npy": {
+      "bytes": 34947200,
+      "crc32": "5e6a0198",
+      "frames": 4266
+    },
+    "P03_cam01_P03_milk.npy": {
+      "bytes": 9486464,
+      "crc32": "75f275fa",
+      "frames": 1158
+    },
+    "P03_cam01_P03_salat.npy": {
+      "bytes": 36446336,
+      "crc32": "7487bc62",
+      "frames": 4449
+    },
+    "P03_cam01_P03_sandwich.npy": {
+      "bytes": 24903808,
+      "crc32": "d051759f",
+      "frames": 3040
+    },
+    "P03_cam01_P03_tea.npy": {
+      "bytes": 10731648,
+      "crc32": "849f3270",
+      "frames": 1310
+    },
+    "P03_stereo01_P03_cereals.npy": {
+      "bytes": 6815872,
+      "crc32": "105d9004",
+      "frames": 832
+    },
+    "P03_stereo01_P03_coffee.npy": {
+      "bytes": 7512192,
+      "crc32": "e358ac84",
+      "frames": 917
+    },
+    "P03_stereo01_P03_milk.npy": {
+      "bytes": 9478272,
+      "crc32": "a994721a",
+      "frames": 1157
+    },
+    "P03_stereo01_P03_sandwich.npy": {
+      "bytes": 24903808,
+      "crc32": "794d346c",
+      "frames": 3040
+    },
+    "P03_stereo01_P03_tea.npy": {
+      "bytes": 10731648,
+      "crc32": "58653aa9",
+      "frames": 1310
+    },
+    "P03_webcam01_P03_cereals.npy": {
+      "bytes": 6815872,
+      "crc32": "3d6375c7",
+      "frames": 832
+    },
+    "P03_webcam01_P03_coffee.npy": {
+      "bytes": 7512192,
+      "crc32": "a4b6ef74",
+      "frames": 917
+    },
+    "P03_webcam01_P03_friedegg.npy": {
+      "bytes": 34947200,
+      "crc32": "8131c0c9",
+      "frames": 4266
+    },
+    "P03_webcam01_P03_milk.npy": {
+      "bytes": 9478272,
+      "crc32": "134dd489",
+      "frames": 1157
+    },
+    "P03_webcam01_P03_salat.npy": {
+      "bytes": 36446336,
+      "crc32": "c2a7d3f9",
+      "frames": 4449
+    },
+    "P03_webcam01_P03_sandwich.npy": {
+      "bytes": 24912000,
+      "crc32": "7d12b7ce",
+      "frames": 3041
+    },
+    "P03_webcam01_P03_tea.npy": {
+      "bytes": 10731648,
+      "crc32": "930bff6e",
+      "frames": 1310
+    },
+    "P03_webcam02_P03_cereals.npy": {
+      "bytes": 6824064,
+      "crc32": "42debd1f",
+      "frames": 833
+    },
+    "P03_webcam02_P03_coffee.npy": {
+      "bytes": 7512192,
+      "crc32": "8f2859b0",
+      "frames": 917
+    },
+    "P03_webcam02_P03_friedegg.npy": {
+      "bytes": 34947200,
+      "crc32": "14fdd7c4",
+      "frames": 4266
+    },
+    "P03_webcam02_P03_milk.npy": {
+      "bytes": 9478272,
+      "crc32": "e22a65ea",
+      "frames": 1157
+    },
+    "P03_webcam02_P03_salat.npy": {
+      "bytes": 36446336,
+      "crc32": "9693c451",
+      "frames": 4449
+    },
+    "P03_webcam02_P03_sandwich.npy": {
+      "bytes": 24903808,
+      "crc32": "6cd915df",
+      "frames": 3040
+    },
+    "P03_webcam02_P03_tea.npy": {
+      "bytes": 10731648,
+      "crc32": "60b0644b",
+      "frames": 1310
+    },
+    "P04_cam01_P04_cereals.npy": {
+      "bytes": 3940480,
+      "crc32": "58fefbfb",
+      "frames": 481
+    },
+    "P04_cam01_P04_friedegg.npy": {
+      "bytes": 27500672,
+      "crc32": "cd85394e",
+      "frames": 3357
+    },
+    "P04_cam01_P04_milk.npy": {
+      "bytes": 6103168,
+      "crc32": "7205a035",
+      "frames": 745
+    },
+    "P04_cam01_P04_pancake.npy": {
+      "bytes": 54820992,
+      "crc32": "72fee069",
+      "frames": 6692
+    },
+    "P04_cam01_P04_sandwich.npy": {
+      "bytes": 11837568,
+      "crc32": "11fe3245",
+      "frames": 1445
+    },
+    "P04_cam01_P04_scrambledegg.npy": {
+      "bytes": 22265984,
+      "crc32": "043d48ac",
+      "frames": 2718
+    },
+    "P04_cam01_P04_tea.npy": {
+      "bytes": 3244160,
+      "crc32": "5afaa46e",
+      "frames": 396
+    },
+    "P04_stereo01_P04_cereals.npy": {
+      "bytes": 3940480,
+      "crc32": "e95d568c",
+      "frames": 481
+    },
+    "P04_stereo01_P04_friedegg.npy": {
+      "bytes": 27500672,
+      "crc32": "6b83b735",
+      "frames": 3357
+    },
+    "P04_stereo01_P04_milk.npy": {
+      "bytes": 6168704,
+      "crc32": "0563b783",
+      "frames": 753
+    },
+    "P04_stereo01_P04_pancake.npy": {
+      "bytes": 54820992,
+      "crc32": "17af6967",
+      "frames": 6692
+    },
+    "P04_stereo01_P04_sandwich.npy": {
+      "bytes": 11845760,
+      "crc32": "d5ea66c1",
+      "frames": 1446
+    },
+    "P04_stereo01_P04_scrambledegg.npy": {
+      "bytes": 22282368,
+      "crc32": "3ed5018d",
+      "frames": 2720
+    },
+    "P04_stereo01_P04_tea.npy": {
+      "bytes": 3244160,
+      "crc32": "c7e6c667",
+      "frames": 396
+    },
+    "P04_webcam01_P04_cereals.npy": {
+      "bytes": 3924096,
+      "crc32": "b9d359f2",
+      "frames": 479
+    },
+    "P04_webcam01_P04_friedegg.npy": {
+      "bytes": 27459712,
+      "crc32": "33e4c1ec",
+      "frames": 3352
+    },
+    "P04_webcam01_P04_milk.npy": {
+      "bytes": 6119552,
+      "crc32": "e2091f11",
+      "frames": 747
+    },
+    "P04_webcam01_P04_pancake.npy": {
+      "bytes": 54820992,
+      "crc32": "418b6ed2",
+      "frames": 6692
+    },
+    "P04_webcam01_P04_salat.npy": {
+      "bytes": 22749312,
+      "crc32": "0d7e628f",
+      "frames": 2777
+    },
+    "P04_webcam01_P04_sandwich.npy": {
+      "bytes": 11837568,
+      "crc32": "7a62f651",
+      "frames": 1445
+    },
+    "P04_webcam01_P04_scrambledegg.npy": {
+      "bytes": 22323328,
+      "crc32": "168466c4",
+      "frames": 2725
+    },
+    "P04_webcam01_P04_tea.npy": {
+      "bytes": 3235968,
+      "crc32": "8d883d7c",
+      "frames": 395
+    },
+    "P04_webcam02_P04_cereals.npy": {
+      "bytes": 3940480,
+      "crc32": "c09e41ce",
+      "frames": 481
+    },
+    "P04_webcam02_P04_friedegg.npy": {
+      "bytes": 27500672,
+      "crc32": "08377b37",
+      "frames": 3357
+    },
+    "P04_webcam02_P04_milk.npy": {
+      "bytes": 6013056,
+      "crc32": "3990e790",
+      "frames": 734
+    },
+    "P04_webcam02_P04_pancake.npy": {
+      "bytes": 54820992,
+      "crc32": "bc49c95e",
+      "frames": 6692
+    },
+    "P04_webcam02_P04_salat.npy": {
+      "bytes": 22749312,
+      "crc32": "635f75b2",
+      "frames": 2777
+    },
+    "P04_webcam02_P04_sandwich.npy": {
+      "bytes": 11837568,
+      "crc32": "d478b1ab",
+      "frames": 1445
+    },
+    "P04_webcam02_P04_scrambledegg.npy": {
+      "bytes": 22323328,
+      "crc32": "a745e1cb",
+      "frames": 2725
+    },
+    "P04_webcam02_P04_tea.npy": {
+      "bytes": 3244160,
+      "crc32": "0c303324",
+      "frames": 396
+    },
+    "P05_cam01_P05_cereals.npy": {
+      "bytes": 9683072,
+      "crc32": "6d514305",
+      "frames": 1182
+    },
+    "P05_cam01_P05_coffee.npy": {
+      "bytes": 9166976,
+      "crc32": "47bc6d13",
+      "frames": 1119
+    },
+    "P05_cam01_P05_friedegg.npy": {
+      "bytes": 27910272,
+      "crc32": "5229f332",
+      "frames": 3407
+    },
+    "P05_cam01_P05_juice.npy": {
+      "bytes": 22864000,
+      "crc32": "8b16a8f0",
+      "frames": 2791
+    },
+    "P05_cam01_P05_pancake.npy": {
+      "bytes": 48267392,
+      "crc32": "34c6cc8c",
+      "frames": 5892
+    },
+    "P05_cam01_P05_salat.npy": {
+      "bytes": 31481984,
+      "crc32": "9e9dd0d7",
+      "frames": 3843
+    },
+    "P05_cam01_P05_sandwich.npy": {
+      "bytes": 22446208,
+      "crc32": "15153b54",
+      "frames": 2740
+    },
+    "P05_cam01_P05_scrambledegg.npy": {
+      "bytes": 22085760,
+      "crc32": "9e62cc95",
+      "frames": 2696
+    },
+    "P05_cam01_P05_tea.npy": {
+      "bytes": 13607040,
+      "crc32": "1e5c2ec9",
+      "frames": 1661
+    },
+    "P05_stereo01_P05_juice.npy": {
+      "bytes": 22864000,
+      "crc32": "b61730aa",
+      "frames": 2791
+    },
+    "P05_stereo01_P05_milk.npy": {
+      "bytes": 8847488,
+      "crc32": "b9e268d8",
+      "frames": 1080
+    },
+    "P06_cam01_P06_cereals.npy": {
+      "bytes": 4071552,
+      "crc32": "ef732caf",
+      "frames": 497
+    },
+    "P06_cam01_P06_coffee.npy": {
+      "bytes": 3866752,
+      "crc32": "dc3b156d",
+      "frames": 472
+    },
+    "P06_cam01_P06_friedegg.npy": {
+      "bytes": 18063488,
+      "crc32": "85d9cf87",
+      "frames": 2205
+    },
+    "P06_cam01_P06_juice.npy": {
+      "bytes": 10764416,
+      "crc32": "89e8a1e9",
+      "frames": 1314
+    },
+    "P06_cam01_P06_milk.npy": {
+      "bytes": 4776064,
+      "crc32": "a3d5cb38",
+      "frames": 583
+    },
+    "P06_cam01_P06_pancake.npy": {
+      "bytes": 40829056,
+      "crc32": "f01447b4",
+      "frames": 4984
+    },
+    "P06_cam01_P06_salat.npy": {
+      "bytes": 26566784,
+      "crc32": "932399ff",
+      "frames": 3243
+    },
+    "P06_cam01_P06_sandwich.npy": {
+      "bytes": 20504704,
+      "crc32": "69d4aac4",
+      "frames": 2503
+    },
+    "P06_cam01_P06_scrambledegg.npy": {
+      "bytes": 11051136,
+      "crc32": "a95e1d6b",
+      "frames": 1349
+    },
+    "P06_cam01_P06_tea.npy": {
+      "bytes": 4186240,
+      "crc32": "85b2681d",
+      "frames": 511
+    },
+    "P06_stereo01_P06_scrambledegg.npy": {
+      "bytes": 11051136,
+      "crc32": "8f8dbad6",
+      "frames": 1349
+    },
+    "P07_cam01_P07_milk.npy": {
+      "bytes": 8224896,
+      "crc32": "129aa1c2",
+      "frames": 1004
+    },
+    "P07_cam01_P07_salat.npy": {
+      "bytes": 27213952,
+      "crc32": "2bc7860a",
+      "frames": 3322
+    },
+    "P07_cam01_P07_scrambledegg.npy": {
+      "bytes": 18579584,
+      "crc32": "65a694d3",
+      "frames": 2268
+    },
+    "P07_stereo01_P07_friedegg.npy": {
+      "bytes": 24469632,
+      "crc32": "1dbbcb69",
+      "frames": 2987
+    },
+    "P07_stereo01_P07_juice.npy": {
+      "bytes": 9814144,
+      "crc32": "8cafe897",
+      "frames": 1198
+    },
+    "P07_stereo01_P07_milk.npy": {
+      "bytes": 8224896,
+      "crc32": "29a64498",
+      "frames": 1004
+    },
+    "P07_stereo01_P07_sandwich.npy": {
+      "bytes": 17490048,
+      "crc32": "8ac6b80c",
+      "frames": 2135
+    },
+    "P07_stereo01_P07_scrambledegg.npy": {
+      "bytes": 18579584,
+      "crc32": "fbd91ca9",
+      "frames": 2268
+    },
+    "P07_stereo01_P07_tea.npy": {
+      "bytes": 5406848,
+      "crc32": "dc1d01fb",
+      "frames": 660
+    },
+    "P07_webcam01_P07_cereals.npy": {
+      "bytes": 7676032,
+      "crc32": "5d5987a6",
+      "frames": 937
+    },
+    "P07_webcam01_P07_friedegg.npy": {
+      "bytes": 24469632,
+      "crc32": "a919c5b6",
+      "frames": 2987
+    },
+    "P07_webcam01_P07_juice.npy": {
+      "bytes": 9814144,
+      "crc32": "41cb7bda",
+      "frames": 1198
+    },
+    "P07_webcam01_P07_milk.npy": {
+      "bytes": 8224896,
+      "crc32": "690b6591",
+      "frames": 1004
+    },
+    "P07_webcam01_P07_pancake.npy": {
+      "bytes": 32014464,
+      "crc32": "bffaf08c",
+      "frames": 3908
+    },
+    "P07_webcam01_P07_salat.npy": {
+      "bytes": 27238528,
+      "crc32": "af150950",
+      "frames": 3325
+    },
+    "P07_webcam01_P07_sandwich.npy": {
+      "bytes": 17490048,
+      "crc32": "e6225689",
+      "frames": 2135
+    },
+    "P07_webcam01_P07_scrambledegg.npy": {
+      "bytes": 18579584,
+      "crc32": "61fd8f77",
+      "frames": 2268
+    },
+    "P07_webcam01_P07_tea.npy": {
+      "bytes": 5406848,
+      "crc32": "a384e18a",
+      "frames": 660
+    },
+    "P08_cam01_P08_juice.npy": {
+      "bytes": 10199168,
+      "crc32": "1ed980c1",
+      "frames": 1245
+    },
+    "P08_cam01_P08_tea.npy": {
+      "bytes": 2998400,
+      "crc32": "df624938",
+      "frames": 366
+    },
+    "P08_webcam01_P08_cereals.npy": {
+      "bytes": 9035904,
+      "crc32": "420e4f3d",
+      "frames": 1103
+    },
+    "P08_webcam01_P08_coffee.npy": {
+      "bytes": 2220160,
+      "crc32": "73229d77",
+      "frames": 271
+    },
+    "P08_webcam01_P08_friedegg.npy": {
+      "bytes": 33636480,
+      "crc32": "aecacee9",
+      "frames": 4106
+    },
+    "P08_webcam01_P08_juice.npy": {
+      "bytes": 10215552,
+      "crc32": "a6e0d778",
+      "frames": 1247
+    },
+    "P08_webcam01_P08_milk.npy": {
+      "bytes": 10952832,
+      "crc32": "0b2de718",
+      "frames": 1337
+    },
+    "P08_webcam01_P08_pancake.npy": {
+      "bytes": 32063616,
+      "crc32": "adfc2292",
+      "frames": 3914
+    },
+    "P08_webcam01_P08_salat.npy": {
+      "bytes": 24453248,
+      "crc32": "46a000a9",
+      "frames": 2985
+    },
+    "P08_webcam01_P08_sandwich.npy": {
+      "bytes": 5496960,
+      "crc32": "def70676",
+      "frames": 671
+    },
+    "P08_webcam01_P08_scrambledegg.npy": {
+      "bytes": 14180480,
+      "crc32": "3a512315",
+      "frames": 1731
+    },
+    "P08_webcam01_P08_tea.npy": {
+      "bytes": 2998400,
+      "crc32": "bfd9a133",
+      "frames": 366
+    },
+    "P09_cam01_P09_coffee.npy": {
+      "bytes": 4677760,
+      "crc32": "7404b080",
+      "frames": 571
+    },
+    "P09_cam01_P09_friedegg.npy": {
+      "bytes": 19538048,
+      "crc32": "bda4f007",
+      "frames": 2385
+    },
+    "P09_cam01_P09_juice.npy": {
+      "bytes": 9592960,
+      "crc32": "8c39831d",
+      "frames": 1171
+    },
+    "P09_cam01_P09_milk.npy": {
+      "bytes": 6070400,
+      "crc32": "3cc04412",
+      "frames": 741
+    },
+    "P09_cam01_P09_scrambledegg.npy": {
+      "bytes": 10510464,
+      "crc32": "c6b5c2c4",
+      "frames": 1283
+    },
+    "P09_cam01_P09_tea.npy": {
+      "bytes": 3457152,
+      "crc32": "3d7b2fb4",
+      "frames": 422
+    },
+    "P09_webcam01_P09_cereals.npy": {
+      "bytes": 6168704,
+      "crc32": "956241b7",
+      "frames": 753
+    },
+    "P09_webcam01_P09_coffee.npy": {
+      "bytes": 4677760,
+      "crc32": "3e6eaf3f",
+      "frames": 571
+    },
+    "P09_webcam01_P09_juice.npy": {
+      "bytes": 9592960,
+      "crc32": "4b274b90",
+      "frames": 1171
+    },
+    "P09_webcam01_P09_milk.npy": {
+      "bytes": 6070400,
+      "crc32": "da027a6b",
+      "frames": 741
+    },
+    "P09_webcam01_P09_pancake.npy": {
+      "bytes": 43081856,
+      "crc32": "6bb13a0c",
+      "frames": 5259
+    },
+    "P09_webcam01_P09_salat.npy": {
+      "bytes": 21889152,
+      "crc32": "63d8cd74",
+      "frames": 2672
+    },
+    "P09_webcam01_P09_sandwich.npy": {
+      "bytes": 13328512,
+      "crc32": "ff9b5bdc",
+      "frames": 1627
+    },
+    "P09_webcam01_P09_scrambledegg.npy": {
+      "bytes": 10510464,
+      "crc32": "e9147aaa",
+      "frames": 1283
+    },
+    "P09_webcam01_P09_tea.npy": {
+      "bytes": 3448960,
+      "crc32": "6491eedf",
+      "frames": 421
+    },
+    "P10_cam01_P10_sandwich.npy": {
+      "bytes": 15114368,
+      "crc32": "5ee21c73",
+      "frames": 1845
+    },
+    "P10_webcam01_P10_cereals.npy": {
+      "bytes": 6783104,
+      "crc32": "f55daf0e",
+      "frames": 828
+    },
+    "P10_webcam01_P10_coffee.npy": {
+      "bytes": 9896064,
+      "crc32": "fe6cb50f",
+      "frames": 1208
+    },
+    "P10_webcam01_P10_friedegg.npy": {
+      "bytes": 29073536,
+      "crc32": "ab9e60e5",
+      "frames": 3549
+    },
+    "P10_webcam01_P10_juice.npy": {
+      "bytes": 19546240,
+      "crc32": "b4aab94d",
+      "frames": 2386
+    },
+    "P10_webcam01_P10_milk.npy": {
+      "bytes": 8052864,
+      "crc32": "a8aaf680",
+      "frames": 983
+    },
+    "P10_webcam01_P10_pancake.npy": {
+      "bytes": 37486720,
+      "crc32": "4dee190f",
+      "frames": 4576
+    },
+    "P10_webcam01_P10_salat.npy": {
+      "bytes": 39723136,
+      "crc32": "d864652b",
+      "frames": 4849
+    },
+    "P10_webcam01_P10_tea.npy": {
+      "bytes": 6889600,
+      "crc32": "4ee339a2",
+      "frames": 841
+    },
+    "P11_cam01_P11_cereals.npy": {
+      "bytes": 4382848,
+      "crc32": "84afe2be",
+      "frames": 535
+    },
+    "P11_cam01_P11_coffee.npy": {
+      "bytes": 3047552,
+      "crc32": "41ab4669",
+      "frames": 372
+    },
+    "P11_cam01_P11_friedegg.npy": {
+      "bytes": 68345984,
+      "crc32": "33288ff5",
+      "frames": 8343
+    },
+    "P11_cam01_P11_milk.npy": {
+      "bytes": 6348928,
+      "crc32": "b3042f5d",
+      "frames": 775
+    },
+    "P11_cam01_P11_pancake.npy": {
+      "bytes": 54820992,
+      "crc32": "c202cb8c",
+      "frames": 6692
+    },
+    "P11_cam01_P11_salat.npy": {
+      "bytes": 22184064,
+      "crc32": "51f72294",
+      "frames": 2708
+    },
+    "P11_cam01_P11_sandwich.npy": {
+      "bytes": 14557312,
+      "crc32": "50978568",
+      "frames": 1777
+    },
+    "P11_cam01_P11_scrambledegg.npy": {
+      "bytes": 21700736,
+      "crc32": "69f5e2e3",
+      "frames": 2649
+    },
+    "P11_cam01_P11_tea.npy": {
+      "bytes": 2711680,
+      "crc32": "b6c6ca71",
+      "frames": 331
+    },
+    "P11_stereo01_P11_milk.npy": {
+      "bytes": 6348928,
+      "crc32": "a023f689",
+      "frames": 775
+    },
+    "P11_webcam01_P11_cereals.npy": {
+      "bytes": 4382848,
+      "crc32": "bd6df2af",
+      "frames": 535
+    },
+    "P11_webcam01_P11_coffee.npy": {
+      "bytes": 3047552,
+      "crc32": "24ee8cce",
+      "frames": 372
+    },
+    "P11_webcam01_P11_friedegg.npy": {
+      "bytes": 68345984,
+      "crc32": "a8262861",
+      "frames": 8343
+    },
+    "P11_webcam01_P11_milk.npy": {
+      "bytes": 6348928,
+      "crc32": "8e30465e",
+      "frames": 775
+    },
+    "P11_webcam01_P11_pancake.npy": {
+      "bytes": 54820992,
+      "crc32": "8366813e",
+      "frames": 6692
+    },
+    "P11_webcam01_P11_salat.npy": {
+      "bytes": 22184064,
+      "crc32": "700de184",
+      "frames": 2708
+    },
+    "P11_webcam01_P11_sandwich.npy": {
+      "bytes": 14557312,
+      "crc32": "4608bcdf",
+      "frames": 1777
+    },
+    "P11_webcam01_P11_scrambledegg.npy": {
+      "bytes": 21700736,
+      "crc32": "8edd1658",
+      "frames": 2649
+    },
+    "P11_webcam01_P11_tea.npy": {
+      "bytes": 2711680,
+      "crc32": "a0a940ad",
+      "frames": 331
+    },
+    "P12_cam01_P12_cereals.npy": {
+      "bytes": 5292160,
+      "crc32": "f8a74559",
+      "frames": 646
+    },
+    "P12_cam01_P12_coffee.npy": {
+      "bytes": 1761408,
+      "crc32": "202da903",
+      "frames": 215
+    },
+    "P12_cam01_P12_friedegg.npy": {
+      "bytes": 34103424,
+      "crc32": "045a1aef",
+      "frames": 4163
+    },
+    "P12_cam01_P12_milk.npy": {
+      "bytes": 6553728,
+      "crc32": "7fa0c48f",
+      "frames": 800
+    },
+    "P12_cam01_P12_pancake.npy": {
+      "bytes": 23511168,
+      "crc32": "e43a59c6",
+      "frames": 2870
+    },
+    "P12_cam01_P12_salat.npy": {
+      "bytes": 17580160,
+      "crc32": "38b767b7",
+      "frames": 2146
+    },
+    "P12_cam01_P12_sandwich.npy": {
+      "bytes": 14123136,
+      "crc32": "5bee58df",
+      "frames": 1724
+    },
+    "P12_cam01_P12_scrambledegg.npy": {
+      "bytes": 22757504,
+      "crc32": "04d9c8e7",
+      "frames": 2778
+    },
+    "P12_cam01_P12_tea.npy": {
+      "bytes": 2138240,
+      "crc32": "b9134f09",
+      "frames": 261
+    },
+    "P12_stereo01_P12_friedegg.npy": {
+      "bytes": 34103424,
+      "crc32": "081d9862",
+      "frames": 4163
+    },
+    "P12_stereo01_P12_salat.npy": {
+      "bytes": 17580160,
+      "crc32": "b187de45",
+      "frames": 2146
+    },
+    "P12_webcam01_P12_cereals.npy": {
+      "bytes": 5292160,
+      "crc32": "37105f05",
+      "frames": 646
+    },
+    "P12_webcam01_P12_coffee.npy": {
+      "bytes": 1761408,
+      "crc32": "76ecf96e",
+      "frames": 215
+    },
+    "P12_webcam01_P12_friedegg.npy": {
+      "bytes": 34103424,
+      "crc32": "4f59cc70",
+      "frames": 4163
+    },
+    "P12_webcam01_P12_milk.npy": {
+      "bytes": 6553728,
+      "crc32": "f2a0b59b",
+      "frames": 800
+    },
+    "P12_webcam01_P12_pancake.npy": {
+      "bytes": 23511168,
+      "crc32": "41306b4f",
+      "frames": 2870
+    },
+    "P12_webcam01_P12_salat.npy": {
+      "bytes": 17580160,
+      "crc32": "c7b9b962",
+      "frames": 2146
+    },
+    "P12_webcam01_P12_sandwich.npy": {
+      "bytes": 14123136,
+      "crc32": "2f12034e",
+      "frames": 1724
+    },
+    "P12_webcam01_P12_scrambledegg.npy": {
+      "bytes": 22757504,
+      "crc32": "78dc8190",
+      "frames": 2778
+    },
+    "P12_webcam01_P12_tea.npy": {
+      "bytes": 2138240,
+      "crc32": "8d3173f9",
+      "frames": 261
+    },
+    "P13_cam01_P13_cereals.npy": {
+      "bytes": 5529728,
+      "crc32": "0c7445e0",
+      "frames": 675
+    },
+    "P13_cam01_P13_coffee.npy": {
+      "bytes": 4792448,
+      "crc32": "917d80cd",
+      "frames": 585
+    },
+    "P13_cam01_P13_friedegg.npy": {
+      "bytes": 22421632,
+      "crc32": "a6463b09",
+      "frames": 2737
+    },
+    "P13_cam01_P13_milk.npy": {
+      "bytes": 4702336,
+      "crc32": "f9c9ff15",
+      "frames": 574
+    },
+    "P13_cam01_P13_pancake.npy": {
+      "bytes": 36339840,
+      "crc32": "751fe6da",
+      "frames": 4436
+    },
+    "P13_cam01_P13_salat.npy": {
+      "bytes": 19333248,
+      "crc32": "005ec2a4",
+      "frames": 2360
+    },
+    "P13_cam01_P13_sandwich.npy": {
+      "bytes": 14368896,
+      "crc32": "f5f8acb9",
+      "frames": 1754
+    },
+    "P13_cam01_P13_scrambledegg.npy": {
+      "bytes": 13885568,
+      "crc32": "070f296f",
+      "frames": 1695
+    },
+    "P13_cam01_P13_tea.npy": {
+      "bytes": 3612800,
+      "crc32": "5899bbce",
+      "frames": 441
+    },
+    "P13_stereo01_P13_cereals.npy": {
+      "bytes": 5529728,
+      "crc32": "9ff041ef",
+      "frames": 675
+    },
+    "P13_stereo01_P13_milk.npy": {
+      "bytes": 4710528,
+      "crc32": "1111e7f1",
+      "frames": 575
+    },
+    "P13_stereo01_P13_pancake.npy": {
+      "bytes": 36339840,
+      "crc32": "006706de",
+      "frames": 4436
+    },
+    "P13_stereo01_P13_scrambledegg.npy": {
+      "bytes": 13885568,
+      "crc32": "35f3988a",
+      "frames": 1695
+    },
+    "P13_stereo01_P13_tea.npy": {
+      "bytes": 3612800,
+      "crc32": "cd4edf08",
+      "frames": 441
+    },
+    "P13_webcam01_P13_cereals.npy": {
+      "bytes": 5537920,
+      "crc32": "d76cb568",
+      "frames": 676
+    },
+    "P13_webcam01_P13_coffee.npy": {
+      "bytes": 4792448,
+      "crc32": "92d8bb89",
+      "frames": 585
+    },
+    "P13_webcam01_P13_friedegg.npy": {
+      "bytes": 22421632,
+      "crc32": "9b911192",
+      "frames": 2737
+    },
+    "P13_webcam01_P13_milk.npy": {
+      "bytes": 4702336,
+      "crc32": "946673fa",
+      "frames": 574
+    },
+    "P13_webcam01_P13_pancake.npy": {
+      "bytes": 36339840,
+      "crc32": "189c6268",
+      "frames": 4436
+    },
+    "P13_webcam01_P13_salat.npy": {
+      "bytes": 19333248,
+      "crc32": "1b771253",
+      "frames": 2360
+    },
+    "P13_webcam01_P13_sandwich.npy": {
+      "bytes": 14377088,
+      "crc32": "28188dd0",
+      "frames": 1755
+    },
+    "P13_webcam01_P13_scrambledegg.npy": {
+      "bytes": 13885568,
+      "crc32": "65505e3f",
+      "frames": 1695
+    },
+    "P13_webcam01_P13_tea.npy": {
+      "bytes": 3612800,
+      "crc32": "9e346a55",
+      "frames": 441
+    },
+    "P14_cam01_P14_cereals.npy": {
+      "bytes": 5914752,
+      "crc32": "68f52408",
+      "frames": 722
+    },
+    "P14_cam01_P14_coffee.npy": {
+      "bytes": 2990208,
+      "crc32": "680a4c59",
+      "frames": 365
+    },
+    "P14_cam01_P14_friedegg.npy": {
+      "bytes": 23519360,
+      "crc32": "9c4a9bff",
+      "frames": 2871
+    },
+    "P14_cam01_P14_juice.npy": {
+      "bytes": 13131904,
+      "crc32": "8cefa7a4",
+      "frames": 1603
+    },
+    "P14_cam01_P14_milk.npy": {
+      "bytes": 6488192,
+      "crc32": "97423f7c",
+      "frames": 792
+    },
+    "P14_cam01_P14_pancake.npy": {
+      "bytes": 48545920,
+      "crc32": "614fac50",
+      "frames": 5926
+    },
+    "P14_cam01_P14_salat.npy": {
+      "bytes": 27992192,
+      "crc32": "5f0c72af",
+      "frames": 3417
+    },
+    "P14_cam01_P14_sandwich.npy": {
+      "bytes": 12042368,
+      "crc32": "a6d2c0ea",
+      "frames": 1470
+    },
+    "P14_cam01_P14_scrambledegg.npy": {
+      "bytes": 23363712,
+      "crc32": "eb35928f",
+      "frames": 2852
+    },
+    "P14_cam01_P14_tea.npy": {
+      "bytes": 3252352,
+      "crc32": "223b39d3",
+      "frames": 397
+    },
+    "P14_stereo01_P14_cereals.npy": {
+      "bytes": 5914752,
+      "crc32": "6128d6f8",
+      "frames": 722
+    },
+    "P14_stereo01_P14_coffee.npy": {
+      "bytes": 2990208,
+      "crc32": "d273bdb3",
+      "frames": 365
+    },
+    "P14_stereo01_P14_friedegg.npy": {
+      "bytes": 23519360,
+      "crc32": "e28a3165",
+      "frames": 2871
+    },
+    "P14_stereo01_P14_juice.npy": {
+      "bytes": 13131904,
+      "crc32": "a72a124a",
+      "frames": 1603
+    },
+    "P14_stereo01_P14_milk.npy": {
+      "bytes": 6488192,
+      "crc32": "6250a08f",
+      "frames": 792
+    }
+  },
+  "skipped_incomplete_member": "data/breakfast/features/P14_stereo01_P14_salat.npy",
+  "total_expected": 1712,
+  "verified_members": 209
+}

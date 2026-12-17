@@ -1,0 +1,76 @@
+{
+  "baseline": "B1",
+  "baseline_gt_gap_points": 6.742369366733205,
+  "baseline_source": "mstcn",
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 0,
+  "bootstrap_unit": "subject",
+  "ci95": [
+    -2.2886560468770476,
+    2.00116609392707
+  ],
+  "dataset": "50salads",
+  "difference_points": 0.02731064458585325,
+  "gap_recovered": null,
+  "method": "proposed",
+  "per_split": [
+    {
+      "difference": 3.401738441745683,
+      "n_units": 5,
+      "split": 2
+    },
+    {
+      "difference": -1.7158880805054544,
+      "n_units": 5,
+      "split": 3
+    },
+    {
+      "difference": -0.8235280678216327,
+      "n_units": 5,
+      "split": 4
+    },
+    {
+      "difference": -0.753079715075183,
+      "n_units": 5,
+      "split": 5
+    }
+  ],
+  "per_training_seed": [
+    {
+      "difference_points": 2.9954704595902277,
+      "seed": 0
+    },
+    {
+      "difference_points": 0.13533349016951401,
+      "seed": 1
+    },
+    {
+      "difference_points": -0.45751097707267085,
+      "seed": 2
+    },
+    {
+      "difference_points": -0.5204304255561514,
+      "seed": 3
+    },
+    {
+      "difference_points": -2.0163093242016528,
+      "seed": 4
+    }
+  ],
+  "seed_difference_sd": 1.83936785908568,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "source": "mstcn",
+  "splits": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "uncertainty": "paired subjects/videos, stratified by split; conditional on the listed training seeds"
+}

@@ -1,0 +1,50 @@
+{
+  "checks": [
+    "complete coverage of every expected positive cut",
+    "one integer class id per prefix frame",
+    "training subjects disjoint from their fold, tuning validation and official test subjects",
+    "one independently recomputed prefix per fold matched every stored label"
+  ],
+  "completion_sha256": "cba015f6617d0d61bc32ce95a8db7e7025574e2ed86a2483dfa90304f61098f0",
+  "dataset": "50salads",
+  "export_directory": "labels/50salads/oof_cuts/split1/tuning",
+  "folds": [
+    {
+      "distinct_prefixes": 1590,
+      "fold": 0,
+      "model_sha256": "ea347ed7c9de5be6178d8cb6ac8894ec29422ef581186ea29e88f4421320fe07",
+      "replayed_frames": 6990,
+      "replayed_video": "rgb-09-1",
+      "videos": 8
+    },
+    {
+      "distinct_prefixes": 1590,
+      "fold": 1,
+      "model_sha256": "e4ae53d762610ecfd4c1d3cabc07548fd72770b112b2e407fc7bd96cd9296f90",
+      "replayed_frames": 5297,
+      "replayed_video": "rgb-13-1",
+      "videos": 8
+    },
+    {
+      "distinct_prefixes": 1450,
+      "fold": 2,
+      "model_sha256": "c2864308e1b0cd9cfd07c4d9477d77df414f54ed0b4491afcefb137b0b53a3fd",
+      "replayed_frames": 11183,
+      "replayed_video": "rgb-07-1",
+      "videos": 8
+    },
+    {
+      "distinct_prefixes": 1115,
+      "fold": 3,
+      "model_sha256": "7c765880c024dbd4391789feca66678ae2d9bfee6523f60722ab0f9148db4fb7",
+      "replayed_frames": 5340,
+      "replayed_video": "rgb-17-1",
+      "videos": 6
+    }
+  ],
+  "n_iterations": 10,
+  "n_prefixes": 5745,
+  "n_videos": 30,
+  "phase": "tuning",
+  "split": 1
+}

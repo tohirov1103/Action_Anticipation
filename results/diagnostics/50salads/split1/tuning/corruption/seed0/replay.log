@@ -1,0 +1,21 @@
+
+MoC (%)  observations=gt  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2       20.99    18.28    17.41    17.72
+α=0.3       23.86    20.51    14.88    14.02
+
+MoC (%)  observations=mstcn  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2        5.37     5.08    10.49    11.85
+α=0.3        8.52    14.09    15.03    18.60
+
+MoC (%)  observations=gt  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2       21.42    22.48    23.56    18.36
+α=0.3       32.90    17.34    15.01    12.92
+
+MoC (%)  observations=mstcn  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2        7.14     8.06     9.84    11.67
+α=0.3       17.16     9.09    13.87    14.40
+results/diagnostics/50salads/split1/tuning/corruption/seed0/summary.json

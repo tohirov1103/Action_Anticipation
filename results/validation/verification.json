@@ -1,0 +1,30 @@
+{
+  "benchmark_training": "not completed; Breakfast features missing and no CUDA device available",
+  "cuda_available": false,
+  "dependencies": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "torch": "2.5.1+cu121"
+  },
+  "features": {
+    "50salads": {
+      "expected": 50,
+      "present": 50
+    },
+    "breakfast": {
+      "expected": 1712,
+      "present": 0
+    }
+  },
+  "fold_validation": {
+    "official_splits": 9,
+    "outer_and_inner_subject_isolation": "passed"
+  },
+  "packaging": "wheel built successfully",
+  "python": "3.12.3",
+  "real_baseline_recheck": "exact match for both GT and MS-TCN observations on 50Salads split 1",
+  "unit_tests": {
+    "count": 27,
+    "status": "passed"
+  }
+}

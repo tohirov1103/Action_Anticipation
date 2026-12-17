@@ -1,0 +1,31 @@
+{
+  "baseline": "B0",
+  "baseline_gt_gap_points": 0.0,
+  "baseline_source": "gt",
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 0,
+  "bootstrap_unit": "subject",
+  "ci95": [
+    1.2139786445381695,
+    9.443966984046266
+  ],
+  "dataset": "50salads",
+  "difference_points": 5.814545589405558,
+  "gap_recovered": null,
+  "method": "proposed",
+  "per_split": [
+    {
+      "difference": 5.814545589405558,
+      "n_units": 5,
+      "split": 1
+    }
+  ],
+  "seeds": [
+    0
+  ],
+  "source": "gt",
+  "splits": [
+    1
+  ],
+  "uncertainty": "paired subjects/videos, stratified by split; conditional on the listed training seeds"
+}

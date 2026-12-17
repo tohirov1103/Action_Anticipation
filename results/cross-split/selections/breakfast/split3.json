@@ -1,0 +1,48 @@
+{
+  "chosen": {
+    "B0": {
+      "epochs": 20,
+      "p": 1.0,
+      "validation_moc": 8.5593375
+    },
+    "B1": {
+      "epochs": 20,
+      "p": 0.5,
+      "validation_moc": 11.09135
+    },
+    "B2": {
+      "epochs": 20,
+      "min_frames": 30,
+      "p": 1.0,
+      "validation_moc": 10.755962499999999
+    },
+    "in_sample": {
+      "epochs": 20,
+      "inherited_from": "proposed",
+      "p": 1.0
+    },
+    "proposed": {
+      "epochs": 20,
+      "p": 1.0,
+      "validation_moc": 12.806025
+    }
+  },
+  "corruption_matched": true,
+  "dataset": "breakfast",
+  "hidden": 256,
+  "k": 4,
+  "layers": 2,
+  "mapping_sha256": "7352004e679ab525bd8e0f0b82c29e64f394f4f5cee4d860dbefd594453c6f6e",
+  "n_iterations": 10,
+  "regime": "cuts",
+  "seg_epochs": 50,
+  "selection_rule": "choose common epochs on B0 validation; select p/windows at that budget; ties prefer shorter epochs, smaller p/window",
+  "split": 3,
+  "stages": 4,
+  "tuning_bundle_sha256": "1dc52828a9d35605648c18262aa9e95a3dfbb7c1a05cf2ad3d3efb9a51b22d04",
+  "tuning_seeds": [
+    0
+  ],
+  "tuning_test_sha256": "1dc52828a9d35605648c18262aa9e95a3dfbb7c1a05cf2ad3d3efb9a51b22d04",
+  "tuning_train_sha256": "b0e31e0be2de3e03da7afea16217bb640b888edc7501ed03e779ad0ee681acf7"
+}

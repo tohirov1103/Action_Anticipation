@@ -1,0 +1,80 @@
+{
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 0,
+  "bootstrap_unit": "subject",
+  "dataset": "50salads",
+  "epochs": 10,
+  "eval_set": "test",
+  "evaluation_videos": 10,
+  "methods": [
+    {
+      "frame_error": 0.25961955985501495,
+      "frame_error_matched": true,
+      "gt_moc": 26.6245,
+      "matched_both": true,
+      "method": "B1_p0.5_e10",
+      "mode": "all",
+      "mstcn_moc": 13.6264,
+      "segment_ratio": 1.4105959133465455
+    },
+    {
+      "frame_error": 0.23561728521933267,
+      "frame_error_matched": true,
+      "gt_moc": 18.4579875,
+      "matched_both": false,
+      "method": "B1_boundary",
+      "mode": "boundary",
+      "mstcn_moc": 11.1281125,
+      "segment_ratio": 1.0
+    },
+    {
+      "frame_error": 0.23150295285986444,
+      "frame_error_matched": true,
+      "gt_moc": 20.4986125,
+      "matched_both": false,
+      "method": "B1_class",
+      "mode": "class",
+      "mstcn_moc": 11.404925,
+      "segment_ratio": 1.0
+    }
+  ],
+  "p": 0.5,
+  "paired_mstcn_comparisons": [
+    {
+      "ci95": [
+        -7.522725294499066,
+        6.546694885613917
+      ],
+      "difference_points": -2.4982902738946464,
+      "reference": "all",
+      "variant": "boundary"
+    },
+    {
+      "ci95": [
+        -4.879838708416862,
+        6.52957157513292
+      ],
+      "difference_points": -2.2214468076367364,
+      "reference": "all",
+      "variant": "class"
+    },
+    {
+      "ci95": [
+        -5.373794211064032,
+        5.895882634135656
+      ],
+      "difference_points": 0.27684346625791,
+      "reference": "boundary",
+      "variant": "class"
+    }
+  ],
+  "phase": "tuning",
+  "prefixes": 5745,
+  "reference_run": "runs/benchmark/50salads/split1/tuning/B1_p0.5_e10/seed0",
+  "seed": 0,
+  "split": 1,
+  "subjects": 5,
+  "target_frame_error": 0.24680405676480266,
+  "target_segment_ratio": 1.3770245335884643,
+  "training_videos": 30
+}

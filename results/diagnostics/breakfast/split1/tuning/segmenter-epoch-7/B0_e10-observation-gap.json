@@ -1,0 +1,27 @@
+{
+  "anticipator_epochs": 10,
+  "anticipator_sha256": "0253be27377c06fa94500d5013f1dd4371edc427a2f0568cefc3c896fcc7933f",
+  "bootstrap_repeats": 2000,
+  "bootstrap_rng_seed": 12012083386893549382,
+  "clean_minus_predicted_points": 49.77223483120006,
+  "dataset": "breakfast",
+  "labels_sha256": "cd700cd698f41516b9ea75e6cadaa1c13a03c41043e93f1618c84a6f5c6f5d3c",
+  "mean_moc_pct": {
+    "epoch7": 5.03234663790864,
+    "gt": 54.8045814691087
+  },
+  "method": "B0_e10",
+  "paired_subject_ci95_points": [
+    46.540833179963435,
+    54.798540024482215
+  ],
+  "phase": "tuning",
+  "seed": 0,
+  "segmenter_epoch": 7,
+  "segmenter_sha256": "e9b5e1fb078bcfc6cc38462325527469b5194a1e73d7dcc757a6580c95c8a18b",
+  "split": 1,
+  "validation_bundle_sha256": "6a35a750cc97a222b578e7ec7c98470f6a1f317d87cefba64bd8a245806d31e1",
+  "validation_subjects": 10,
+  "validation_videos": 374,
+  "verified_window_scores": 16
+}

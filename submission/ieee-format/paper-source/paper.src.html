@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Learning to Forecast Actions from Imperfect Video Labels: Training on Measured Segmentation Errors</title>
+<style>
+@page { size: A4; margin: 17mm 14.5mm 20mm 14.5mm;
+  @bottom-center { content: counter(page); font: 8pt "Times New Roman", "Liberation Serif", serif; } }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: #000; background: #fff; font-family: "Times New Roman", "Liberation Serif", "Nimbus Roman", serif;
+  font-size: 10pt; line-height: 1.16; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+h1.title { font-size: 23pt; font-weight: normal; text-align: center; line-height: 1.12; margin: 0 6mm 9pt; }
+.authors { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; margin: 0 4mm 7pt; }
+.authors .name { font-size: 11pt; }
+.authors .aff { font-size: 9pt; font-style: italic; line-height: 1.2; }
+.authors .mail { font-size: 9pt; line-height: 1.2; }
+.course { text-align: center; font-size: 9pt; font-style: italic; margin: 0 0 12pt; }
+.cols { column-count: 2; column-gap: 5mm; }
+.abstract, .keywords { font-size: 9pt; font-weight: bold; line-height: 1.15; margin: 0 0 6pt; }
+.abstract i, .keywords i { font-weight: bold; }
+h2 { font-size: 10pt; font-weight: normal; font-variant: small-caps; text-align: center; margin: 9pt 0 4pt; break-after: avoid; letter-spacing: 0.02em; }
+h3 { font-size: 10pt; font-weight: normal; font-style: italic; margin: 6pt 0 2pt; break-after: avoid; }
+p { margin: 0; text-indent: 1em; }
+p.ni, h2 + p, h3 + p, .eq + p.ni { text-indent: 0; }
+ul.bul { margin: 1pt 0 2pt; padding-left: 1.2em; }
+ul.bul li { margin: 0 0 1pt; }
+.run { font-style: italic; }
+.eq { display: flex; align-items: center; margin: 4pt 0; break-inside: avoid; }
+.eq .m { flex: 1; text-align: center; font-style: italic; }
+.eq .m .u { font-style: normal; }
+.eq .n { width: 2.2em; text-align: right; }
+.tbl { margin: 7pt 0 7pt; break-inside: avoid; }
+.tcap { text-align: center; font-size: 8pt; line-height: 1.2; margin-bottom: 3pt; }
+.tcap .tn { display: block; }
+.tcap .tt { font-variant: small-caps; display: block; }
+table { width: 100%; border-collapse: collapse; font-size: 7.6pt; line-height: 1.18; text-align: left; hyphens: manual; }
+table th, table td { padding: 1.4pt 3pt; vertical-align: top; }
+table thead th { border-top: 0.9pt solid #000; border-bottom: 0.6pt solid #000; font-weight: bold; }
+table tbody tr:last-child td { border-bottom: 0.9pt solid #000; }
+table td.r, table th.r { text-align: right; white-space: nowrap; }
+table td.c, table th.c { text-align: center; }
+table tr.sep td { border-top: 0.4pt solid #888; }
+.tnote { font-size: 7pt; line-height: 1.2; margin-top: 2pt; text-align: left; }
+figure { margin: 7pt 0 7pt; break-inside: avoid; }
+figure img { width: 100%; height: auto; display: block; }
+figcaption { font-size: 8pt; line-height: 1.2; margin-top: 3pt; text-align: justify; }
+.alg { border-top: 0.9pt solid #000; border-bottom: 0.9pt solid #000; margin: 7pt 0; font-size: 8pt; line-height: 1.28; break-inside: avoid; text-align: left; hyphens: manual; }
+.alg .ah { border-bottom: 0.6pt solid #000; padding: 1.5pt 0; }
+.alg ol { margin: 2pt 0 2pt; padding-left: 2.1em; }
+.alg ol li { padding-left: 0.2em; }
+.alg .i1 { padding-left: 1.2em; } .alg .i2 { padding-left: 2.4em; }
+.alg .cm { color: #000; }
+.refs { font-size: 8pt; line-height: 1.2; text-align: left; hyphens: manual; }
+.refs .ref { display: grid; grid-template-columns: 2.3em 1fr; margin-bottom: 2pt; break-inside: avoid; }
+.sc { font-variant: small-caps; }
+b.lead { font-weight: bold; }
+</style>
+</head>
+<body>
+<h1 class="title">Learning to Forecast Actions from Imperfect Video Labels: Training on Measured Segmentation Errors</h1>
+<div class="authors">
+  <div><div class="name">Foziljon Mamadaliev</div><div class="aff">BS in Computer Science<br>Central Asian University<br>Tashkent, Uzbekistan</div><div class="mail">230336@centralasian.uz</div></div>
+  <div><div class="name">Hikmatulloh Tohirov</div><div class="aff">BS in Computer Science<br>Central Asian University<br>Tashkent, Uzbekistan</div><div class="mail">230272@centralasian.uz</div></div>
+  <div><div class="name">Abdikarim Xalilov</div><div class="aff">BS in Computer Science<br>Central Asian University<br>Tashkent, Uzbekistan</div><div class="mail">230544@centralasian.uz</div></div>
+</div>
+<div class="course">Team Swift · Fourth-Year Computer Vision Research Project · Lecturer: Ibragim Atadjanov · 16 December 2026</div>
+
+<div class="cols">
+<p class="abstract ni"><i>Abstract</i>—A label-based action forecaster reads the actions observed so far and predicts what happens next. It is trained on annotated histories but deployed on histories produced by a segmentation model, so it never learns from the errors it will meet. We tested whether training on measured segmentation errors helps. Within each training split, MS-TCN segmenters that had never seen a participant labelled that participant’s videos, and a recurrent forecaster trained on these out-of-fold histories mixed with annotations. Across all Breakfast and 50Salads splits and five seeds, out-of-fold training raised mean-over-classes accuracy on predicted histories over clean-label training by 2.77 points on Breakfast (paired 95% interval 2.57 to 3.36) and 1.78 on 50Salads (0.02 to 3.36), with no detectable loss on clean histories. Against simulated segment errors the gains were 1.52 and 0.11 points; the second interval included zero, so the planned criterion was not met. On Breakfast, in-sample segmenter histories did better still, and accuracy with predicted histories stayed below 10%. A post hoc diagnostic on all 1,712 Breakfast test videos explains both results: segmenting an observed prefix on its own makes MS-TCN end 85.3% of histories in the background label, against 4.9% in the annotations. With whole-video segmentation, a diagnostic that sees future frames, the clean-label forecaster’s score rose from 6.41% to 32.66%. The main obstacle on Breakfast is a truncation artefact shared by every segmenter, not errors specific to unseen participants.</p>
+<p class="keywords ni"><i>Index Terms</i>—action anticipation, temporal action segmentation, MS-TCN, training with noisy inputs, out-of-fold prediction, Breakfast, 50Salads</p>
+
+<h2>I. Introduction</h2>
+<p>Long-term action anticipation predicts which actions will occur over the coming minutes of a video and for how long [@abufarha2018]. Label-based forecasters reduce the observed video to a sequence of action labels and durations and extrapolate that sequence. In the original evaluation of the recurrent forecaster of Abu Farha <i>et al.</i>, Breakfast accuracy after observing 20% of a video and predicting the next 10% fell from 60.4% mean over classes (MoC) with annotated histories to 18.1% with histories inferred from the video [@abufarha2018]. Newer work responds with new architectures that forecast from visual features directly or jointly with segmentation [@futr; @actfusion; @mmant].</p>
+<p>We study a cheaper change. The forecaster is trained on annotated histories but tested on histories from a segmenter, so it never sees the segmenter’s typical errors: fragmented segments, shifted boundaries and wrong labels. If part of the accuracy drop is this train–test mismatch, training on realistic errors should recover some of it without changing the architecture. Realistic errors must come from a segmenter that did not train on the same video, because a segmenter labels its own training videos almost perfectly. We therefore generate training histories out of fold, following stacked generalisation [@wolpert], with folds grouped by participant. The idea is related to scheduled sampling, which feeds a sequence model its own predictions during training [@bengio].</p>
+<p>Our contributions are:</p>
+<ul class="bul">
+<li>a controlled comparison of five training conditions (clean labels, fitted simulated errors, test-time smoothing, and in-sample and out-of-fold segmenter histories) on all official splits of Breakfast and 50Salads, with five seeds and participant-paired bootstrap intervals;</li>
+<li>a leakage-controlled out-of-fold protocol in which every training prefix is segmented on its own, as at test time, and tuning uses nested participant-held-out folds;</li>
+<li>a diagnostic showing that on Breakfast the dominant error in predicted histories is a truncation artefact shared by all segmenters, which explains the low absolute scores and the strong in-sample result;</li>
+<li>a verified release: all 3,600 window scores were recomputed from archived forecasts, and 51 tests check the reimplementations against the original code.</li>
+</ul>
+<p>The project proposal hypothesised that out-of-fold training would beat clean-label training (B0) and simulated-error training (B1) on predicted histories on both datasets, while losing at most one point with clean histories. It named two ways to refute this: B1 or in-sample histories matching the proposed method, or a small gap between clean and predicted histories. We answer three research questions:</p>
+<ul class="bul">
+<li><b>RQ1 (gain):</b> Does out-of-fold training improve accuracy with predicted histories over clean-label training?</li>
+<li><b>RQ2 (specificity):</b> Is the gain specific to measured, participant-held-out errors, compared with simulated errors, test-time smoothing and in-sample errors?</li>
+<li><b>RQ3 (cost and limits):</b> What does the method cost with clean histories, and what limits accuracy with predicted histories?</li>
+</ul>
+<p>Section II reviews related work. Section III describes the method and Section IV the experimental setup. Section V reports the results and Section VI discusses them, including the status of each proposal objective. Section VII concludes.</p>
+
+<h2>II. Related Work</h2>
+<p><b class="lead">Anticipation from labels and features.</b> Abu Farha <i>et al.</i> introduced the observe-<i>α</i>, predict-<i>β</i> protocol and RNN and CNN forecasters that read action labels [@abufarha2018]. Their uncertainty-aware follow-up also trains on annotations, tests on segmenter outputs and reports robustness to noisy input [@uaa]. FUTR predicts all future actions in parallel from visual features with a transformer [@futr], ActFusion learns segmentation and anticipation jointly with diffusion [@actfusion], and m&amp;m-Ant adds text cues and hierarchical labels, noting that inaccurate segmentation misleads anticipation [@mmant]. These works change the model; we keep the model of [@abufarha2018] and change only its training histories.</p>
+<p><b class="lead">Segmentation.</b> MS-TCN refines frame-wise predictions over several stages of dilated temporal convolutions [@mstcn] and is the standard segmenter for the released I3D features [@i3d; @zenodo]. It is designed and trained to label complete videos.</p>
+<p><b class="lead">Training on imperfect inputs.</b> Scheduled sampling exposes a recurrent model to its own predictions to reduce the mismatch between training and inference [@bengio]. Stacking trains a second-level model on first-level predictions made out of fold [@wolpert]. We combine the two ideas: the forecaster’s training inputs come from first-level segmenters that never saw the participant. Table I summarises the comparison.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE I</span><span class="tt">Comparison with the Closest Approaches</span></div>
+<table>
+<thead><tr><th>Approach</th><th>Forecaster input: training → test</th><th>Gap for our question</th></tr></thead>
+<tbody>
+<tr><td>RNN, CNN [@abufarha2018]</td><td>annotated labels → annotated or inferred labels</td><td>never trained on inferred labels</td></tr>
+<tr><td>Uncertainty-aware [@uaa]</td><td>annotated labels → segmenter labels</td><td>mismatch not measured</td></tr>
+<tr><td>FUTR, ActFusion [@futr; @actfusion]</td><td>visual features → visual features</td><td>new architecture; no explicit history</td></tr>
+<tr><td>m&amp;m-Ant [@mmant]</td><td>features, text and labels → same</td><td>new architecture</td></tr>
+<tr><td>Scheduled sampling [@bengio]</td><td>own predictions → own predictions</td><td>generation errors, not segmentation errors</td></tr>
+<tr><td>This work</td><td>annotations mixed with out-of-fold segmenter labels → segmenter labels</td><td>same model; only training histories change</td></tr>
+</tbody></table></div>
+
+<h2>III. Method</h2>
+<p>Fig. 1 shows the pipeline. Every condition uses the same segmenter at test time and the same forecaster architecture; the proposed change concerns only the histories the forecaster sees during training.</p>
+<figure><img src="fig/method_tall.svg" alt="Pipeline: training with out-of-fold segmenter histories, and the shared test pipeline">
+<figcaption>Fig. 1. Method. Top: four MS-TCN segmenters, each trained without one participant fold, label every training prefix of that fold; the forecaster trains on these histories with probability <i>p</i>. Bottom: at test time a segmenter trained on the whole split labels the observed prefix, and the frozen forecaster predicts the future. Orange boxes mark the proposed change.</figcaption></figure>
+
+<h3>A. Task and evaluation protocol</h3>
+<p>A video has <i>N</i> frames with action labels. The model observes the first ⌊<i>αN</i>⌋ frames and predicts the labels of the next ⌊<i>βN</i>⌋, with <i>α</i> ∈ {0.2, 0.3} and <i>β</i> ∈ {0.1, 0.2, 0.3, 0.5} [@abufarha2018]. The scored frames of one window are</p>
+<div class="eq"><div class="m"><i>W</i>(<i>α</i>, <i>β</i>) = [ ⌊<i>αN</i>⌋, min(⌊<i>αN</i>⌋ + ⌊<i>βN</i>⌋, <i>N</i>) ),</div><div class="n">(1)</div></div>
+<p class="ni">Correct and total frame counts are pooled over all test videos for each class <i>c</i>, and</p>
+<div class="eq"><div class="m">MoC <span class="u">=</span> (100 / |C⁺|) Σ<sub>c∈C⁺</sub> correct<sub>c</sub> / total<sub>c</sub> ,</div><div class="n">(2)</div></div>
+<p class="ni">where C⁺ is the set of classes present in the scored annotations, as in the original evaluation code. The primary score averages the eight windows of a split and then weights the official splits equally.</p>
+
+<h3>B. Segmenter</h3>
+<p>MS-TCN [@mstcn] maps 2,048-dimensional I3D features [@i3d] to frame-wise class scores. Four stages each contain ten residual dilated convolutions with 64 channels, kernel width three and dilations from 1 to 512; each later stage refines the probabilities of the previous one. The loss is frame-wise cross-entropy plus 0.15 times a truncated squared difference between consecutive log-probabilities. We train for 50 epochs with Adam [@kingma] at a learning rate of 5×10<sup>−4</sup>, one video per step, using every Breakfast feature and every second 50Salads feature. Our PyTorch port keeps the original architecture, loss and hyperparameters, and unit tests compare it and the segmentation metrics with the original code. Every observed prefix, at test time and for every training cut, is segmented on its own, so no future feature enters a history.</p>
+
+<h3>C. Anticipator</h3>
+<p>The forecaster reimplements the RNN of [@abufarha2018] in PyTorch. Each observed segment is encoded as a one-hot label and its duration in units of <i>N</i>/<i>κ</i>, with <i>κ</i> = 6 on Breakfast as in the original and <i>κ</i> = 20 on 50Salads; with <i>κ</i> = 6 the duration outputs collapsed to zero on 50Salads, and <i>κ</i> = 20 was chosen on the split 1 tuning fold (25.4% against 18.8% MoC). The last 25 segments pass through a 128-unit layer, a two-layer GRU [@gru] with 256 units and a second 128-unit layer, which outputs next-action logits and two non-negative durations: the remainder of the current action and the length of the next one. Training minimises cross-entropy plus the squared error of the durations with Adam at 10<sup>−3</sup> and batches of 512 examples. Training examples cut each annotated segment at the midpoints of ten equal parts, and the targets always come from the annotations. At test time the model forecasts recursively (Algorithm 1). One forecast to the longest horizon supplies the shorter horizons, which is equivalent because the recursion only extends the sequence.</p>
+<div class="alg"><div class="ah"><b>Algorithm 1</b> Recursive forecasting</div>
+<ol>
+<li><b>Input:</b> observed labels <i>o</i><sub>1</sub> … <i>o<sub>T</sub></i>; video length <i>N</i>; horizon <i>H</i> = ⌊<i>βN</i>⌋</li>
+<li><b>Output:</b> labels of frames <i>T</i> + 1 … <i>T</i> + <i>H</i></li>
+<li>(<i>a</i>, <i>ℓ</i>) ← run-length segments of <i>o</i>; covered ← 0</li>
+<li><b>while</b> covered &lt; <i>H</i> <b>do</b></li>
+<li class="i1">(logits, <i>r</i>, <i>n</i>) ← GRU(last 25 segments of (<i>a</i>, <i>ℓ</i>)) ▷ <i>r</i>, <i>n</i> in frames</li>
+<li class="i1"><b>if</b> ⌊<i>r</i>⌋ &gt; 0 <b>then</b> extend the last segment by <i>r</i>; covered += ⌊<i>r</i>⌋</li>
+<li class="i1"><b>if</b> ⌊<i>n</i>⌋ &gt; 0 <b>then</b> append (argmax logits, <i>n</i>); covered += ⌊<i>n</i>⌋</li>
+<li class="i1"><b>if</b> ⌊<i>r</i>⌋ = ⌊<i>n</i>⌋ = 0 <b>then</b> extend the last segment by <i>H</i>; covered += <i>H</i></li>
+<li><b>return</b> frames <i>T</i> + 1 … <i>T</i> + <i>H</i> of the expanded (<i>a</i>, <i>ℓ</i>)</li>
+</ol></div>
+<p>Four deviations from the original code are deliberate and tested. When a history has more than 25 segments we keep the last 25 rather than the first, so over-segmented histories are not penalised. Examples are reshuffled every epoch. The video length <i>N</i> comes from the annotation file. The GRU uses PyTorch’s default initialisation, while the linear layers keep the original one.</p>
+
+<h3>D. Measured-error training</h3>
+<p>Algorithm 2 builds the out-of-fold histories. Within an official training split, participants are divided into <i>K</i> = 4 folds balanced by video count. For each fold, an MS-TCN trained on the other three folds labels every training cut of the held-out videos, each cut from its own prefix. Every training video therefore receives predicted histories from a segmenter that never saw its participant, while the targets stay annotated. In each epoch, example <i>i</i> uses its predicted history with probability <i>p</i> and its annotated history otherwise:</p>
+<div class="eq"><div class="m">h̃<sub>i</sub> = m<sub>i</sub> h<sub>i</sub><sup>pred</sup> + (1 − m<sub>i</sub>) h<sub>i</sub><sup>GT</sup>,  m<sub>i</sub> ~ Bernoulli(p).</div><div class="n">(3)</div></div>
+<div class="alg"><div class="ah"><b>Algorithm 2</b> Out-of-fold training histories</div>
+<ol>
+<li><b>Input:</b> training split <i>D</i> grouped by participant; <i>K</i> = 4; cut points cuts(<i>v</i>)</li>
+<li><b>Output:</b> predicted history <i>P</i>[<i>v</i>, <i>t</i>] for every training video <i>v</i> and cut <i>t</i></li>
+<li>split the participants of <i>D</i> into folds <i>F</i><sub>1</sub> … <i>F<sub>K</sub></i>, balanced by video count</li>
+<li><b>for</b> <i>k</i> = 1 … <i>K</i> <b>do</b></li>
+<li class="i1"><i>S<sub>k</sub></i> ← train MS-TCN on <i>D</i> ∖ <i>F<sub>k</sub></i></li>
+<li class="i1"><b>for each</b> video <i>v</i> ∈ <i>F<sub>k</sub></i> and cut <i>t</i> ∈ cuts(<i>v</i>) <b>do</b></li>
+<li class="i2"><i>P</i>[<i>v</i>, <i>t</i>] ← <i>S<sub>k</sub></i>(features of frames 1 … <i>t</i> of <i>v</i>) ▷ prefix only</li>
+<li>check fold membership, prefix lengths and class ids; replay one prefix per fold</li>
+<li><b>return</b> <i>P</i></li>
+</ol></div>
+
+<h3>E. Compared conditions</h3>
+<p>Table II lists the five conditions. They share the architecture, training examples, targets and selected epoch budget, and differ only in the training histories or in test-time processing. B1 perturbs annotated histories by shifting boundaries, swapping whole segments, and splitting and merging segments, with replacement labels drawn uniformly. Its rates are fitted so that the frame-error rate and the ratio of predicted to annotated segments match the out-of-fold histories within 0.03 and 0.15, and the achieved statistics are checked on every training cut. B2 merges observed segments shorter than a threshold into their longer neighbour.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE II</span><span class="tt">Training and Evaluation Conditions</span></div>
+<table>
+<thead><tr><th>Condition</th><th>Training histories</th><th>Test history</th><th>Tuned</th></tr></thead>
+<tbody>
+<tr><td>B0</td><td>annotations only</td><td>MS-TCN prefix</td><td>epochs (shared)</td></tr>
+<tr><td>B1</td><td>annotations mixed with simulated segment errors</td><td>MS-TCN prefix</td><td><i>p</i></td></tr>
+<tr><td>B2</td><td>annotations only</td><td>smoothed MS-TCN prefix</td><td>threshold</td></tr>
+<tr><td>In-sample</td><td>annotations mixed with labels from a segmenter trained on the same videos</td><td>MS-TCN prefix</td><td><i>p</i> of proposed</td></tr>
+<tr><td>Proposed</td><td>annotations mixed with out-of-fold labels (Alg. 2)</td><td>MS-TCN prefix</td><td><i>p</i></td></tr>
+</tbody></table></div>
+
+<h3>F. Model selection without test leakage</h3>
+<p>Each official training split holds out one participant fold for tuning, and the out-of-fold histories of the tuning phase come from inner segmenters that also exclude the tuning participants. With seed 0, B0 selects an epoch budget of 10 or 20 shared by all conditions. At that budget, B1 and the proposed method select <i>p</i> ∈ {0.5, 1} and B2 a threshold of 5, 15 or 30 frames, by mean validation MoC on predicted histories; ties favour shorter training and smaller values. In-sample training inherits the proposed <i>p</i>. The official runs use seeds 0–4 with the selected settings, which are listed per split in the Appendix.</p>
+
+<h2>IV. Experimental Setup</h2>
+<h3>A. Data</h3>
+<p>Table III summarises the datasets [@kuehne; @stein]. We use the I3D features, annotations and official splits of the public MS-TCN release [@zenodo]. The 30.2 GB archive matched its published MD5 checksum, and every feature file matched the length of its annotation. On 50Salads we score the release’s 19 labels, which add action start and action end to the 17 actions used in [@abufarha2018], so published 50Salads numbers are not directly comparable.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE III</span><span class="tt">Datasets</span></div>
+<table>
+<thead><tr><th></th><th class="r">Breakfast</th><th class="r">50Salads</th></tr></thead>
+<tbody>
+<tr><td>Videos</td><td class="r">1,712</td><td class="r">50</td></tr>
+<tr><td>Participants</td><td class="r">52</td><td class="r">25</td></tr>
+<tr><td>Action labels</td><td class="r">48</td><td class="r">19</td></tr>
+<tr><td>Official splits</td><td class="r">4</td><td class="r">5</td></tr>
+<tr><td>Test videos per split</td><td class="r">252 / 451 / 433 / 576</td><td class="r">10</td></tr>
+<tr><td>Feature frames used</td><td class="r">all</td><td class="r">every second</td></tr>
+</tbody></table></div>
+
+<h3>B. Uncertainty and decision rule</h3>
+<p>For each comparison we resample participants within each split with 2,000 draws [@efron], using identical draws for both conditions and all five seeds, recompute class counts and MoC on each draw, and average the splits draw by draw. Camera views of one Breakfast participant and repeated 50Salads sessions stay together. The 95% percentile intervals describe sampling uncertainty conditional on the trained seeds; seed variation is reported separately. The decision rule, fixed before the official Breakfast comparison, requires the paired intervals of the proposed method against B0 and against B1 on predicted histories to lie above zero on both datasets. With clean histories, the lower bound of the proposed-minus-B0 interval must exceed −1 point. We also report the fraction of the B0 observation gap that the proposed method recovers,</p>
+<div class="eq"><div class="m">R = (M<sub>prop</sub><sup>pred</sup> − M<sub>B0</sub><sup>pred</sup>) / (M<sub>B0</sub><sup>GT</sup> − M<sub>B0</sub><sup>pred</sup>),</div><div class="n">(4)</div></div>
+<p class="ni">where <i>M</i> is the primary score. <i>R</i> describes this pipeline; it is not a causal decomposition of the information that segmentation loses.</p>
+
+<h3>C. Truncation diagnostic</h3>
+<p>After the main results, we examined why Breakfast accuracy with predicted histories was so low. For every test video we segmented the whole video and, separately, each observed prefix on its own with the official segmenter of its split, and compared frame accuracy, the label of the last observed frame and the share of histories ending in the background label SIL. We then scored the frozen seed-0 B0 and proposed forecasters twice: with the study’s prefix histories, which reproduced the official scores to within 10<sup>−4</sup> points, and with whole-video labels cut at the same frame. Whole-video labels use future features, so they give a diagnostic bound, not a valid test input.</p>
+
+<h3>D. Implementation and compute</h3>
+<p>Table IV lists the software. The study trained 90 MS-TCN models, with 84 hours of logged training time (73.5 on Breakfast), and 279 forecasters (225 official and 54 for tuning) on one laptop with an NVIDIA GeForce RTX 3050 Laptop GPU; parts of the queue ran on its CPU. The pipeline records checksums of inputs and outputs, resumes interrupted training and refuses incompatible outputs. Before the tables were written, all 3,600 official window scores were recomputed from the archived forecasts. The code has 4,469 lines plus 1,708 lines of tests.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE IV</span><span class="tt">Software</span></div>
+<table>
+<thead><tr><th>Component</th><th>Version</th><th>Role</th></tr></thead>
+<tbody>
+<tr><td>Python</td><td>3.12</td><td>runtime</td></tr>
+<tr><td>PyTorch</td><td>2.5.1</td><td>segmenter and forecaster</td></tr>
+<tr><td>NumPy</td><td>2.3.5</td><td>data handling, bootstrap</td></tr>
+<tr><td>Matplotlib</td><td>3.10.8</td><td>figures</td></tr>
+<tr><td>unittest</td><td>51 tests</td><td>reference transcriptions, leakage, recovery</td></tr>
+</tbody></table></div>
+
+<h2>V. Results</h2>
+<h3>A. Official scores</h3>
+<p>Table V reports the primary scores. With clean histories, B0 came within 2.0 points of the published RNN on Breakfast (47.36% against 49.36%, averaged over the same eight windows) [@abufarha2018]. Replacing clean with predicted histories cost B0 40.89 points on Breakfast and 5.45 points on 50Salads. With predicted histories, in-sample training scored highest on Breakfast (10.06%) and the proposed method scored highest on 50Salads (17.84%, close to B1’s 17.73%).</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE V</span><span class="tt">Mean-over-Classes Accuracy (%), Mean ± SD over Five Seeds</span></div>
+<table>
+<thead><tr><th rowspan="2">Condition</th><th class="c" colspan="2">Breakfast</th><th class="c" colspan="2">50Salads</th></tr>
+<tr><th class="r">Predicted</th><th class="r">Clean</th><th class="r">Predicted</th><th class="r">Clean</th></tr></thead>
+<tbody>
+<tr><td>B0</td><td class="r">6.47 ± 0.26</td><td class="r">47.36 ± 0.76</td><td class="r">16.06 ± 0.80</td><td class="r">21.50 ± 1.53</td></tr>
+<tr><td>B1</td><td class="r">7.71 ± 0.17</td><td class="r"><b>50.59</b> ± 1.11</td><td class="r">17.73 ± 1.03</td><td class="r"><b>23.86</b> ± 1.41</td></tr>
+<tr><td>B2</td><td class="r">8.40 ± 0.19</td><td class="r">47.35 ± 0.75</td><td class="r">16.25 ± 1.05</td><td class="r">21.50 ± 1.53</td></tr>
+<tr><td>In-sample</td><td class="r"><b>10.06</b> ± 0.18</td><td class="r">47.53 ± 0.61</td><td class="r">16.59 ± 1.15</td><td class="r">21.36 ± 1.26</td></tr>
+<tr><td>Proposed</td><td class="r">9.23 ± 0.33</td><td class="r">47.99 ± 0.82</td><td class="r"><b>17.84</b> ± 1.21</td><td class="r">23.33 ± 1.22</td></tr>
+</tbody></table>
+<div class="tnote">“Predicted” and “clean” name the test history. Each score averages eight windows; official splits weigh equally. Bold: highest mean in each column.</div></div>
+
+<h3>B. Paired effects (RQ1, RQ2)</h3>
+<p>Fig. 2 and Table VI give the paired differences. The proposed method beat B0 on predicted histories on both datasets, by 2.77 points on Breakfast (2.57 to 3.36) and 1.78 points on 50Salads (0.02 to 3.36). It beat B1 by 1.52 points on Breakfast (1.22 to 2.03) but not on 50Salads (0.11; −2.12 to 2.04). Three of the four primary intervals lay above zero, so the planned criterion was not met. In-sample histories beat out-of-fold ones on Breakfast by 0.83 points (0.44 to 1.18), whereas the out-of-fold advantage of 1.24 points on 50Salads was inconclusive (−0.64 to 3.29). On Breakfast every alternative history improved on B0, with intervals above zero: B1 by 1.24, B2 by 1.94 and in-sample training by 3.60 points. On 50Salads only B1’s gain of 1.67 points (0.45 to 3.22) cleared zero.</p>
+<figure><img src="fig/forest.svg" alt="Paired differences with 95% intervals">
+<figcaption>Fig. 2. Proposed method minus each comparator in MoC points, with participant-paired 95% intervals conditional on five seeds. Filled markers meet the criterion: a lower bound above zero, or above the dashed −1-point margin for clean histories.</figcaption></figure>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE VI</span><span class="tt">Paired Differences in MoC Points [95% Interval]</span></div>
+<table>
+<thead><tr><th>Comparison</th><th class="r">Breakfast</th><th class="r">50Salads</th></tr></thead>
+<tbody>
+<tr><td>Proposed − B0</td><td class="r">+2.77 [2.57, 3.36]</td><td class="r">+1.78 [0.02, 3.36]</td></tr>
+<tr><td>Proposed − B1</td><td class="r">+1.52 [1.22, 2.03]</td><td class="r">+0.11 [−2.12, 2.04]</td></tr>
+<tr><td>Proposed − in-sample</td><td class="r">−0.83 [−1.18, −0.44]</td><td class="r">+1.24 [−0.64, 3.29]</td></tr>
+<tr class="sep"><td>B1 − B0</td><td class="r">+1.24 [1.10, 1.63]</td><td class="r">+1.67 [0.45, 3.22]</td></tr>
+<tr><td>B2 − B0</td><td class="r">+1.94 [1.51, 2.47]</td><td class="r">+0.19 [−0.49, 0.82]</td></tr>
+<tr><td>In-sample − B0</td><td class="r">+3.60 [3.34, 4.24]</td><td class="r">+0.53 [−0.54, 1.44]</td></tr>
+<tr class="sep"><td>Proposed − B0, clean</td><td class="r">+0.63 [−0.80, 1.42]</td><td class="r">+1.82 [−0.16, 3.53]</td></tr>
+</tbody></table>
+<div class="tnote">Predicted test histories except the last row. Seed SD of the proposed-minus-B0 difference on predicted histories: 0.36 (Breakfast) and 0.67 points (50Salads).</div></div>
+
+<h3>C. Clean histories and recovered gap (RQ3)</h3>
+<p>With clean histories, the proposed-minus-B0 differences were +0.63 points on Breakfast (−0.80 to 1.42) and +1.82 on 50Salads (−0.16 to 3.53); both lower bounds exceeded the −1-point margin. The averages hide variation between splits: on Breakfast split 3 the proposed model trailed B0 by 3.76 points with clean histories, while it led on split 2 by 4.69 (Appendix). By (4), the proposed method recovered 7% of B0’s gap on Breakfast and 33% on 50Salads.</p>
+
+<h3>D. Calibration of the simulated errors</h3>
+<p>B1 met both tolerances in 8 of its 18 fitted profiles (nine splits, tuning and official phases). Every miss concerned the frame-error rate; the segment-count ratio stayed within tolerance throughout. All four official Breakfast profiles missed. On split 1 the simulator produced 36.1% frame error against a measured 45.2%, and on splits 2–4 it overshot by 3.8 to 9.4 points. The Breakfast gain over B1 therefore mixes the type of error with its rate.</p>
+
+<h3>E. Demonstration</h3>
+<p>Fig. 3 shows the timeline demonstration for the first Breakfast test video in sorted order, a choice fixed before forecasts were inspected. In the annotations the observed prefix ends in <i>pour cereals</i>, but the segmenter labelled the entire 20% prefix as background. Both forecasters then continued the background before predicting actions that mostly belong to other activities.</p>
+<figure><img src="fig/timeline.svg" alt="Timeline of annotated, predicted and forecast actions for one Breakfast video">
+<figcaption>Fig. 3. Demonstration on Breakfast video P03_cam01_P03_cereals (split 1, seed 0): annotations, the MS-TCN history of the first 20%, and the forecasts of B0 and the proposed model for the next 50% of the video. SIL is the background label.</figcaption></figure>
+
+<h3>F. Truncation diagnostic</h3>
+<p>Table VII and Fig. 4 summarise the diagnostic on all 1,712 Breakfast test videos. Segmenting whole videos, the official segmenters labelled 64.4% of frames correctly. Segmenting the first 20% on its own reduced accuracy on those same frames from 56.5% to 19.5%, and the last observed frame, which anchors the forecast, was correct in 9.5% of videos instead of 65.1%. Of the prefix-only histories, 85.3% ended in SIL, against 4.1% of whole-video labels and 4.9% of annotations. The training histories show the same pattern: across all {{CUTS_N}} Breakfast training cuts, {{OOF_SIL}}% of out-of-fold and {{INS_SIL}}% of in-sample histories ended in SIL, against {{GT_SIL}}% of annotated ones, and their last label was correct in {{OOF_OK}}% and {{INS_OK}}% of cuts. Because the in-sample segmenter makes this error as often as the out-of-fold one, holding participants out changes little about the dominant error. On 50Salads, 99 of 100 test prefix histories ended in an action rather than a start or end label, and prefix frame accuracy was 74–87% across splits and observation fractions.</p>
+<p>With whole-video labels cut at the same frame, seed-0 B0 scored 32.66% instead of 6.41%, closing 65% of its 40.59-point gap to clean histories. The proposed model scored 32.87% instead of 8.77%, so its advantage over B0 nearly vanished.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE VII</span><span class="tt">Breakfast Truncation Diagnostic (1,712 Test Videos)</span></div>
+<table>
+<thead><tr><th>Measure</th><th class="r">Prefix segmented alone</th><th class="r">Whole video segmented</th></tr></thead>
+<tbody>
+<tr><td>Frame accuracy, first 20%</td><td class="r">19.5%</td><td class="r">56.5%</td></tr>
+<tr><td>Frame accuracy, first 30%</td><td class="r">29.9%</td><td class="r">59.0%</td></tr>
+<tr><td>Last frame correct, 20% / 30%</td><td class="r">9.5% / 8.5%</td><td class="r">65.1% / 69.3%</td></tr>
+<tr><td>History ends in SIL, 20% / 30%</td><td class="r">85.3% / 82.0%</td><td class="r">4.1% / 1.1%</td></tr>
+<tr class="sep"><td>B0 MoC, seed 0</td><td class="r">6.41</td><td class="r">32.66</td></tr>
+<tr><td>Proposed MoC, seed 0</td><td class="r">8.77</td><td class="r">32.87</td></tr>
+</tbody></table>
+<div class="tnote">Annotations end in SIL in 4.9% (20%) and 2.0% (30%) of videos. With annotated histories, seed-0 B0 scored 47.00%. Whole-video labels use future frames and are not a valid test input.</div></div>
+<figure><img src="fig/truncation.svg" alt="Bar chart comparing whole-video and prefix-only segmentation on Breakfast">
+<figcaption>Fig. 4. Segmenting the observed 20% on its own (orange) instead of within the whole video (blue): frame accuracy on the same frames, accuracy of the last observed frame, and the share of histories that end in the background label SIL.</figcaption></figure>
+
+<h3>G. Comparison with published results</h3>
+<p>Table VIII places the results beside published numbers for the same eight windows. On Breakfast our best score with predicted histories is far below FUTR, which forecasts from visual features. The whole-video diagnostic shows that the forecaster can use good histories, which places the shortfall in how prefixes are segmented rather than in the forecaster itself.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE VIII</span><span class="tt">Comparison with Published Results (Mean of Eight Windows, %)</span></div>
+<table>
+<thead><tr><th>Method</th><th>Observed input</th><th class="r">Breakfast</th><th class="r">50Salads*</th></tr></thead>
+<tbody>
+<tr><td>RNN [@abufarha2018]</td><td>annotated history</td><td class="r">49.36</td><td class="r">27.45</td></tr>
+<tr><td>B0 (ours)</td><td>annotated history</td><td class="r">47.36</td><td class="r">21.50</td></tr>
+<tr class="sep"><td>FUTR [@futr]</td><td>I3D features</td><td class="r">26.58</td><td class="r">25.96</td></tr>
+<tr><td>In-sample (ours)</td><td>MS-TCN prefix history</td><td class="r">10.06</td><td class="r">16.59</td></tr>
+<tr><td>Proposed (ours)</td><td>MS-TCN prefix history</td><td class="r">9.23</td><td class="r">17.84</td></tr>
+</tbody></table>
+<div class="tnote">Published rows average Table 1 of each paper. *Published 50Salads results use 17 action labels; ours use 19.</div></div>
+
+<h2>VI. Discussion</h2>
+<h3>A. RQ1: gain over clean-label training</h3>
+<p>Training on out-of-fold histories improved accuracy with predicted histories on both datasets. The Breakfast evidence is strong. The 50Salads lower bound of 0.02 points rests on five participants per test split, so we treat it as weak evidence of a gain rather than an established one.</p>
+<h3>B. RQ2: specificity of measured errors</h3>
+<p>The answer is partly. On Breakfast the proposed method beat simulated errors and smoothing, but in-sample histories did better, and the diagnostic explains why: the dominant error comes from truncating the input, not from unseen participants. Training on any prefix-only segmenter output teaches the forecaster that a trailing SIL usually hides an action in progress, a pattern that the fitted simulator, with uniformly drawn replacement labels, cannot produce. On 50Salads, where this artefact is absent, the proposed method did not beat B1. Our evidence therefore does not show that participant-held-out errors are more useful than other realistic errors.</p>
+<h3>C. RQ3: cost and limits</h3>
+<p>We detected no cost with clean histories, although individual splits varied by several points in both directions. The limit on Breakfast is the segmentation of prefixes. Whole-video labels lifted B0 to 32.66% and removed most of the proposed method’s advantage, which suggests that much of the Breakfast gain comes from adapting to the truncation artefact. Training the segmenter on truncated videos, or using a causal segmenter, may matter more than the forecaster’s training histories.</p>
+<h3>D. Threats to validity</h3>
+<ul class="bul">
+<li><b>Timing of the protocol.</b> The protocol was written after baseline and pilot results were available; the decision rule was fixed before the official Breakfast comparison. The diagnostic in Section V-F is post hoc and uses seed 0 only.</li>
+<li><b>Few participant clusters.</b> Each 50Salads test split has five participants. Percentile bootstrap intervals with few clusters can understate uncertainty [@cameron], and all intervals are conditional on the five trained seeds.</li>
+<li><b>Simulator calibration.</b> B1 missed the frame-error tolerance in 10 of 18 profiles, including all official Breakfast profiles.</li>
+<li><b>Selection.</b> Settings were selected with one seed and differ between splits.</li>
+<li><b>Protocol limits.</b> The forecaster uses the known video length, the released features may contain temporal context from their extraction, and our 50Salads label set differs from the published one.</li>
+<li><b>One segmenter family.</b> A single-stage stress test ran only on the 50Salads split 1 validation fold.</li>
+</ul>
+<h3>E. Status of the proposal objectives</h3>
+<p>Table IX compares the outcome with the proposal. The experimental programme is complete for the main comparison and in-sample ablation; the narrower diagnostics remain pilots.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE IX</span><span class="tt">Proposal Objectives and Status</span></div>
+<table>
+<thead><tr><th>Objective (proposal)</th><th>Evidence and status</th></tr></thead>
+<tbody>
+<tr><td>B0, B1 and proposed on all splits, five seeds, intervals</td><td><b>Met.</b> Nine splits, five conditions, five seeds; 3,600 verified scores</td></tr>
+<tr><td>Beat B0 and B1 on both datasets</td><td><b>Partly met.</b> Three of four paired intervals above zero; not B1 on 50Salads</td></tr>
+<tr><td>Lose ≤ 1 point with clean histories</td><td><b>Met.</b> Both lower bounds above −1</td></tr>
+<tr><td>Refutation: B1 or in-sample match; small gap</td><td><b>Partly triggered.</b> B1 matched on 50Salads; in-sample better on Breakfast; 50Salads gap 5.45 points</td></tr>
+<tr><td>Split the gap into mismatch and lost information</td><td><b>Not established.</b> <i>R</i> is descriptive; truncation is a third factor</td></tr>
+<tr><td>Ablations: in-sample; boundary vs class; <i>p</i></td><td><b>Met / pilot / met.</b> Boundary vs class on 50Salads split 1 validation only</td></tr>
+<tr><td>Stress test with a weaker segmenter</td><td><b>Pilot.</b> 50Salads split 1 validation; intervals include zero</td></tr>
+<tr><td>FUTR reference</td><td><b>Partly met.</b> Published numbers quoted; not rerun</td></tr>
+<tr><td>Failure analysis; timeline demo</td><td><b>Partly met / met.</b> Class-level analysis on one split; demo in Fig. 3</td></tr>
+</tbody></table></div>
+
+<h2>VII. Conclusion and Future Work</h2>
+<p>Training a label-based forecaster on measured segmentation errors improved its accuracy with predicted histories on Breakfast and 50Salads at no detectable cost with clean histories. The gain over a fitted simulator was clear on Breakfast and absent on 50Salads, and in-sample histories did better on Breakfast, so the planned criterion was not met. The diagnostic changes the interpretation: on Breakfast, segmenting a prefix on its own makes the segmenter end most histories in background, and every prefix-trained condition partly learns to compensate. Holding participants out matters less than how the observed prefix is segmented.</p>
+<p>Three follow-ups follow directly. First, train the segmenter on randomly truncated videos or replace it with a causal segmenter, and rerun the comparison. Second, extend the simulator with the trailing-background error so that B1 becomes a matched control. Third, repeat the comparison with more participants per split, including blind evaluation of event-level failures.</p>
+
+<h2>Appendix</h2>
+<p class="ni">Tables X and XI give the per-split scores and the settings selected on each tuning fold.</p>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE X</span><span class="tt">MoC (%) per Official Split, Mean over Five Seeds</span></div>
+<table style="font-size:7pt">
+<thead><tr><th rowspan="2">Split</th><th class="c" colspan="5">Predicted histories</th><th class="c" colspan="5">Clean histories</th></tr>
+<tr><th class="r">B0</th><th class="r">B1</th><th class="r">B2</th><th class="r">IS</th><th class="r">Prop</th><th class="r">B0</th><th class="r">B1</th><th class="r">B2</th><th class="r">IS</th><th class="r">Prop</th></tr></thead>
+<tbody>
+<tr><td>BF 1</td><td class="r">4.83</td><td class="r">5.68</td><td class="r">5.52</td><td class="r">8.02</td><td class="r">7.38</td><td class="r">46.67</td><td class="r">49.43</td><td class="r">46.64</td><td class="r">48.07</td><td class="r">48.55</td></tr>
+<tr><td>BF 2</td><td class="r">6.04</td><td class="r">7.79</td><td class="r">9.16</td><td class="r">9.59</td><td class="r">9.22</td><td class="r">45.41</td><td class="r">49.51</td><td class="r">45.41</td><td class="r">46.64</td><td class="r">50.10</td></tr>
+<tr><td>BF 3</td><td class="r">8.27</td><td class="r">10.22</td><td class="r">11.16</td><td class="r">13.12</td><td class="r">11.90</td><td class="r">49.43</td><td class="r">50.99</td><td class="r">49.43</td><td class="r">46.43</td><td class="r">45.67</td></tr>
+<tr><td>BF 4</td><td class="r">6.73</td><td class="r">7.14</td><td class="r">7.78</td><td class="r">9.52</td><td class="r">8.43</td><td class="r">47.93</td><td class="r">52.42</td><td class="r">47.93</td><td class="r">48.98</td><td class="r">47.64</td></tr>
+<tr class="sep"><td>50S 1</td><td class="r">15.27</td><td class="r">15.51</td><td class="r">13.87</td><td class="r">15.47</td><td class="r">15.95</td><td class="r">18.90</td><td class="r">19.22</td><td class="r">18.90</td><td class="r">18.46</td><td class="r">20.21</td></tr>
+<tr><td>50S 2</td><td class="r">19.11</td><td class="r">16.89</td><td class="r">18.56</td><td class="r">18.09</td><td class="r">20.29</td><td class="r">25.08</td><td class="r">28.16</td><td class="r">25.08</td><td class="r">23.32</td><td class="r">31.15</td></tr>
+<tr><td>50S 3</td><td class="r">18.96</td><td class="r">20.66</td><td class="r">21.20</td><td class="r">20.42</td><td class="r">18.95</td><td class="r">27.62</td><td class="r">24.83</td><td class="r">27.62</td><td class="r">26.25</td><td class="r">26.08</td></tr>
+<tr><td>50S 4</td><td class="r">15.10</td><td class="r">21.03</td><td class="r">15.31</td><td class="r">16.28</td><td class="r">20.21</td><td class="r">19.63</td><td class="r">28.63</td><td class="r">19.63</td><td class="r">21.90</td><td class="r">21.35</td></tr>
+<tr><td>50S 5</td><td class="r">11.85</td><td class="r">14.54</td><td class="r">12.29</td><td class="r">12.71</td><td class="r">13.79</td><td class="r">16.28</td><td class="r">18.48</td><td class="r">16.28</td><td class="r">16.85</td><td class="r">17.83</td></tr>
+</tbody></table>
+<div class="tnote">BF: Breakfast; 50S: 50Salads; IS: in-sample; Prop: proposed.</div></div>
+<div class="tbl">
+<div class="tcap"><span class="tn">TABLE XI</span><span class="tt">Settings Selected on Each Tuning Fold (Seed 0)</span></div>
+<table>
+<thead><tr><th>Split</th><th class="r">Epochs</th><th class="r"><i>p</i>, proposed</th><th class="r"><i>p</i>, B1</th><th class="r">B2 threshold</th></tr></thead>
+<tbody>
+<tr><td>Breakfast 1</td><td class="r">20</td><td class="r">0.5</td><td class="r">1</td><td class="r">30</td></tr>
+<tr><td>Breakfast 2</td><td class="r">20</td><td class="r">0.5</td><td class="r">0.5</td><td class="r">30</td></tr>
+<tr><td>Breakfast 3</td><td class="r">20</td><td class="r">1</td><td class="r">0.5</td><td class="r">30</td></tr>
+<tr><td>Breakfast 4</td><td class="r">10</td><td class="r">1</td><td class="r">0.5</td><td class="r">30</td></tr>
+<tr class="sep"><td>50Salads 1</td><td class="r">10</td><td class="r">1</td><td class="r">0.5</td><td class="r">30</td></tr>
+<tr><td>50Salads 2</td><td class="r">20</td><td class="r">1</td><td class="r">0.5</td><td class="r">30</td></tr>
+<tr><td>50Salads 3</td><td class="r">20</td><td class="r">0.5</td><td class="r">0.5</td><td class="r">15</td></tr>
+<tr><td>50Salads 4</td><td class="r">20</td><td class="r">1</td><td class="r">1</td><td class="r">5</td></tr>
+<tr><td>50Salads 5</td><td class="r">10</td><td class="r">0.5</td><td class="r">1</td><td class="r">5</td></tr>
+</tbody></table>
+<div class="tnote">B2 thresholds are in frames of the original video.</div></div>
+
+<h2>Acknowledgment</h2>
+<p class="ni">We thank Ibragim Atadjanov for supervision, and the authors of MS-TCN and of the original anticipation code for releasing the features and implementations on which this study builds.</p>
+
+<h2>Ethics and Data Statement</h2>
+<p class="ni">The study used only the released I3D features, annotations and splits of Breakfast and 50Salads; it did not use raw video, collect new data or redistribute recordings. The Breakfast record lists CC BY 4.0 and the University of Dundee lists CC BY-NC-SA 4.0 for 50Salads; the licence version of the feature deposit is being confirmed before any redistribution of features. The upstream MS-TCN and anticipation code carry MIT terms with the Commons Clause, and both notices are included with our code. Code and aggregate results are available from the authors; features and trained models are not redistributed. AI tools assisted with the literature search, implementation, verification, analysis and manuscript preparation (Claude, Anthropic; Codex, OpenAI). Every number in this paper was regenerated from the archived study outputs, and the authors are responsible for all content.</p>
+
+<h2>References</h2>
+<div class="refs">{{REFERENCES}}</div>
+</div>
+</body>
+</html>

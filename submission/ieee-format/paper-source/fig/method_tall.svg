@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" width="700" height="900" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#202D57"/></marker></defs>
+<rect width="700" height="900" fill="white"/>
+<rect x="14" y="16" width="672" height="494" rx="10" fill="none" stroke="#c9cfdd" stroke-dasharray="6 5"/>
+<text x="58" y="43" font-size="21" font-weight="700" fill="#202D57">Training (proposed change)</text>
+<rect x="14" y="566" width="672" height="326" rx="10" fill="none" stroke="#c9cfdd" stroke-dasharray="6 5"/>
+<text x="58" y="593" font-size="21" font-weight="700" fill="#202D57">Test (every method)</text>
+<rect x="58" y="70" width="290" height="118" rx="8" fill="#F1F4FA" stroke="#9aa5c4" stroke-width="1.3"/>
+<text x="203.0" y="110.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">Training split</text>
+<text x="203.0" y="136.3" font-size="21" text-anchor="middle" fill="#191919">subjects in 4 disjoint</text>
+<text x="203.0" y="162.0" font-size="21" text-anchor="middle" fill="#191919">folds</text>
+<rect x="378" y="70" width="290" height="118" rx="8" fill="#fff4ec" stroke="#f47230" stroke-width="2.2"/>
+<text x="523.0" y="110.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">MS-TCN × 4</text>
+<text x="523.0" y="136.3" font-size="21" text-anchor="middle" fill="#191919">trained on 3 folds,</text>
+<text x="523.0" y="162.0" font-size="21" text-anchor="middle" fill="#191919">labels the 4th fold</text>
+<rect x="378" y="222" width="290" height="118" rx="8" fill="#fff4ec" stroke="#f47230" stroke-width="2.2"/>
+<text x="523.0" y="262.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">Measured errors</text>
+<text x="523.0" y="288.4" font-size="21" text-anchor="middle" fill="#191919">prefix-only labels for</text>
+<text x="523.0" y="314.0" font-size="21" text-anchor="middle" fill="#191919">every training cut</text>
+<rect x="58" y="222" width="290" height="118" rx="8" fill="#fff4ec" stroke="#f47230" stroke-width="2.2"/>
+<text x="203.0" y="262.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">Mix histories</text>
+<text x="203.0" y="288.4" font-size="21" text-anchor="middle" fill="#191919">predicted with prob. p,</text>
+<text x="203.0" y="314.0" font-size="21" text-anchor="middle" fill="#191919">ground truth otherwise</text>
+<rect x="58" y="374" width="290" height="118" rx="8" fill="#F1F4FA" stroke="#9aa5c4" stroke-width="1.3"/>
+<text x="203.0" y="414.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">Train GRU anticipator</text>
+<text x="203.0" y="440.4" font-size="21" text-anchor="middle" fill="#191919">future targets always</text>
+<text x="203.0" y="466.0" font-size="21" text-anchor="middle" fill="#191919">ground truth</text>
+<rect x="58" y="610" width="290" height="118" rx="8" fill="#F1F4FA" stroke="#9aa5c4" stroke-width="1.3"/>
+<text x="203.0" y="650.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">Test video</text>
+<text x="203.0" y="676.4" font-size="21" text-anchor="middle" fill="#191919">I3D features of the</text>
+<text x="203.0" y="702.0" font-size="21" text-anchor="middle" fill="#191919">first 20% or 30%</text>
+<rect x="378" y="610" width="290" height="118" rx="8" fill="#F1F4FA" stroke="#9aa5c4" stroke-width="1.3"/>
+<text x="523.0" y="650.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">MS-TCN</text>
+<text x="523.0" y="676.4" font-size="21" text-anchor="middle" fill="#191919">whole training split;</text>
+<text x="523.0" y="702.0" font-size="21" text-anchor="middle" fill="#191919">prefix only</text>
+<rect x="378" y="762" width="290" height="118" rx="8" fill="#F1F4FA" stroke="#9aa5c4" stroke-width="1.3"/>
+<text x="523.0" y="815.5" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">Predicted history</text>
+<text x="523.0" y="841.2" font-size="21" text-anchor="middle" fill="#191919">labels and durations</text>
+<rect x="58" y="762" width="290" height="118" rx="8" fill="#F1F4FA" stroke="#9aa5c4" stroke-width="1.3"/>
+<text x="203.0" y="802.7" font-size="21" text-anchor="middle" fill="#202D57" font-weight="700">Frozen anticipator</text>
+<text x="203.0" y="828.4" font-size="21" text-anchor="middle" fill="#191919">forecast next 10–50%;</text>
+<text x="203.0" y="854.0" font-size="21" text-anchor="middle" fill="#191919">MoC vs ground truth</text>
+<path d="M348,129.0 L374,129.0" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M523.0,188 L523.0,218" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M378,281.0 L352,281.0" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M203.0,340 L203.0,370" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M58,433.0 L34,433.0 L34,821.0 L54,821.0" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+<text x="128" y="546" font-size="17.849999999999998" fill="#5c5c5c" font-style="italic" text-anchor="middle">trained weights</text>
+<path d="M348,669.0 L374,669.0" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M523.0,728 L523.0,758" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M378,850 L352,850" fill="none" stroke="#202D57" stroke-width="2" marker-end="url(#ah)"/>
+</svg>

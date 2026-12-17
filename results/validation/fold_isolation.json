@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "dataset": "breakfast",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 1,
+      "status": "pass",
+      "tuning_subjects": 10
+    },
+    {
+      "dataset": "breakfast",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 2,
+      "status": "pass",
+      "tuning_subjects": 10
+    },
+    {
+      "dataset": "breakfast",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 3,
+      "status": "pass",
+      "tuning_subjects": 9
+    },
+    {
+      "dataset": "breakfast",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 4,
+      "status": "pass",
+      "tuning_subjects": 10
+    },
+    {
+      "dataset": "50salads",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 1,
+      "status": "pass",
+      "tuning_subjects": 5
+    },
+    {
+      "dataset": "50salads",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 2,
+      "status": "pass",
+      "tuning_subjects": 5
+    },
+    {
+      "dataset": "50salads",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 3,
+      "status": "pass",
+      "tuning_subjects": 5
+    },
+    {
+      "dataset": "50salads",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 4,
+      "status": "pass",
+      "tuning_subjects": 5
+    },
+    {
+      "dataset": "50salads",
+      "inner_folds": 4,
+      "outer_folds": 4,
+      "split": 5,
+      "status": "pass",
+      "tuning_subjects": 5
+    }
+  ],
+  "python39_syntax_files": 35
+}

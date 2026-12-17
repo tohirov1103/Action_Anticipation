@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "differing_saved_prediction_frames": 0,
+      "max_moc_error": 0.0,
+      "source": "gt"
+    },
+    {
+      "differing_saved_prediction_frames": 0,
+      "max_moc_error": 0.0,
+      "source": "mstcn"
+    }
+  ],
+  "dataset": "50salads",
+  "device": "cpu",
+  "seed": 0,
+  "split": 1
+}

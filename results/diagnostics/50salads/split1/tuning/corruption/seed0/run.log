@@ -1,0 +1,64 @@
+{
+  "parameters": {
+    "boundary_scale": 0.38825954578158717,
+    "swap_probability": 0.0,
+    "split_rate": 0.0,
+    "merge_probability": 0.0
+  },
+  "matched": false,
+  "objective": 0.10235247673989072
+}
+B1 is an approximate match: inspect target/achieved statistics and increase calibration effort before making a matched-corruption claim.
+30 training videos, 5750 examples, 0 source fallbacks to gt
+epoch 1/10  loss 3.4111
+epoch 2/10  loss 3.3320
+epoch 3/10  loss 3.1350
+epoch 4/10  loss 3.0186
+epoch 5/10  loss 2.9273
+epoch 6/10  loss 2.8404
+epoch 7/10  loss 2.7585
+epoch 8/10  loss 2.6405
+epoch 9/10  loss 2.4716
+epoch 10/10  loss 2.3961
+
+MoC (%)  observations=gt  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2       20.99    18.28    17.41    17.72
+α=0.3       23.86    20.51    14.88    14.02
+
+MoC (%)  observations=mstcn  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2        5.37     5.08    10.49    11.85
+α=0.3        8.52    14.09    15.03    18.60
+{
+  "parameters": {
+    "boundary_scale": 0.0,
+    "swap_probability": 0.23452964366956214,
+    "split_rate": 0.0,
+    "merge_probability": 0.0
+  },
+  "matched": false,
+  "objective": 0.10236428789494878
+}
+B1 is an approximate match: inspect target/achieved statistics and increase calibration effort before making a matched-corruption claim.
+30 training videos, 5750 examples, 0 source fallbacks to gt
+epoch 1/10  loss 3.4111
+epoch 2/10  loss 3.3320
+epoch 3/10  loss 3.1433
+epoch 4/10  loss 3.0265
+epoch 5/10  loss 2.9432
+epoch 6/10  loss 2.8473
+epoch 7/10  loss 2.7697
+epoch 8/10  loss 2.5970
+epoch 9/10  loss 2.4553
+epoch 10/10  loss 2.4142
+
+MoC (%)  observations=gt  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2       21.42    22.48    23.56    18.36
+α=0.3       32.90    17.34    15.01    12.92
+
+MoC (%)  observations=mstcn  videos=10 (test)
+            β=0.1    β=0.2    β=0.3    β=0.5
+α=0.2        7.14     8.06     9.84    11.67
+α=0.3       17.16     9.09    13.87    14.40

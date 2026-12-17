@@ -1,0 +1,57 @@
+{
+  "completion_sha256": "2953d3752fff37f1abb386b14c227d60ee236778e27543e9f22ab0f0a53e46c9",
+  "dataset": "50salads",
+  "export_directory": "labels/50salads/oof_cuts/split1",
+  "jobs": [
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/50salads/split1/fold0.bundle",
+      "model_sha256": "54f1c64a0f1c6dc213a396b3ee17c00eb62f83514af0146d0c62b71b5a5323f9",
+      "prefixes": 1750,
+      "replay": {
+        "frames": 4589,
+        "video": "rgb-06-1"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 10
+    },
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/50salads/split1/fold1.bundle",
+      "model_sha256": "382ecd668ecba326a3e82e279c6de48b07e27632972476bda0c99ad7c98d04db",
+      "prefixes": 1855,
+      "replay": {
+        "frames": 11183,
+        "video": "rgb-07-1"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 10
+    },
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/50salads/split1/fold2.bundle",
+      "model_sha256": "641da4ff5bdef6c96352a2d25e461ae9661b047b21307a582d7210fc091822be",
+      "prefixes": 2030,
+      "replay": {
+        "frames": 5297,
+        "video": "rgb-13-1"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 10
+    },
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/50salads/split1/fold3.bundle",
+      "model_sha256": "a6085f7f534721e69033cf27033a184e9227d891ac05bd2ff4be34fe1d496d71",
+      "prefixes": 1860,
+      "replay": {
+        "frames": 6990,
+        "video": "rgb-09-1"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 10
+    }
+  ],
+  "kind": "oof",
+  "n_iterations": 10,
+  "n_prefixes": 7495,
+  "n_videos": 40,
+  "phase": "main",
+  "split": 1
+}

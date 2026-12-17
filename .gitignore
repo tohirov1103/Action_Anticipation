@@ -1,0 +1,26 @@
+data/
+labels/
+logs/
+models/
+runs/
+__pycache__/
+*.pyc
+.venv/
+smoke*/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+*.lock
+
+# Large or regenerable files kept out of the public repository
+results/gpu/
+*.pt
+*.pth
+*.ckpt
+/submission.zip
+.agents/
+.aws/
+.codex/
+# per-frame segmenter outputs (same kind of data as labels/)
+results/diagnostics/**/prefix/

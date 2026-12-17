@@ -1,0 +1,9 @@
+{
+  "archive": "data/data.zip",
+  "dataset": "breakfast",
+  "release_md5": "078aa08875747e6264b892ae6e0ac7be",
+  "size_bytes": 30210005282,
+  "verified_at": "2026-11-19T22:52:39+05:00",
+  "verified_features": 1712,
+  "zenodo_record": 3625992
+}

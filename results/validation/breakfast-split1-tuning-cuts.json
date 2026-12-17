@@ -1,0 +1,57 @@
+{
+  "completion_sha256": "30fec6955ba364b72cf71b68de7d44787a168f65a5159ff39618861144aebb5c",
+  "dataset": "breakfast",
+  "export_directory": "labels/breakfast/oof_cuts/split1/tuning",
+  "jobs": [
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/breakfast/split1/tuning/fold0.bundle",
+      "model_sha256": "cafe4077df530b13a882cf9b72cf1e9ec09de24a3b7055be5b2eb34f8be2a34b",
+      "prefixes": 15451,
+      "replay": {
+        "frames": 194,
+        "video": "P17_cam01_P17_cereals"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 278
+    },
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/breakfast/split1/tuning/fold1.bundle",
+      "model_sha256": "c7b1122fe94670f97b3faf3663903a1a0061ec623d6ed9c4e52edd1d1250fb15",
+      "prefixes": 15118,
+      "replay": {
+        "frames": 339,
+        "video": "P26_cam01_P26_cereals"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 269
+    },
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/breakfast/split1/tuning/fold2.bundle",
+      "model_sha256": "0f178b41ed7012df5f9e31741418ee3cd12858a122b20cd33b5d47b70eebd68f",
+      "prefixes": 16165,
+      "replay": {
+        "frames": 178,
+        "video": "P16_cam01_P16_cereals"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 270
+    },
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/folds/breakfast/split1/tuning/fold3.bundle",
+      "model_sha256": "a4d6ada24f72f4d6ad296dfb9c5de6f845dc2f549be9b84373fb63be11d6b7b4",
+      "prefixes": 14202,
+      "replay": {
+        "frames": 165,
+        "video": "P19_cam01_P19_cereals"
+      },
+      "training_inputs_fingerprinted": true,
+      "videos": 269
+    }
+  ],
+  "kind": "oof",
+  "n_iterations": 10,
+  "n_prefixes": 60936,
+  "n_videos": 1086,
+  "phase": "tuning",
+  "split": 1
+}

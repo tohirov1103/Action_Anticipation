@@ -1,0 +1,58 @@
+{
+  "baseline": "B0",
+  "baseline_gt_gap_points": 0.0,
+  "baseline_source": "gt",
+  "bootstrap_repeats": 2000,
+  "bootstrap_seed": 0,
+  "bootstrap_unit": "subject",
+  "ci95": [
+    0.425791442612321,
+    3.9086029012783103
+  ],
+  "dataset": "breakfast",
+  "difference_points": 1.8825492873185041,
+  "gap_recovered": null,
+  "method": "proposed",
+  "per_split": [
+    {
+      "difference": 1.8825492873185041,
+      "n_units": 13,
+      "split": 1
+    }
+  ],
+  "per_training_seed": [
+    {
+      "difference_points": -1.0732493287134375,
+      "seed": 0
+    },
+    {
+      "difference_points": 2.6842200607491478,
+      "seed": 1
+    },
+    {
+      "difference_points": 6.754685485847347,
+      "seed": 2
+    },
+    {
+      "difference_points": 1.748691614290557,
+      "seed": 3
+    },
+    {
+      "difference_points": -0.7016013955810934,
+      "seed": 4
+    }
+  ],
+  "seed_difference_sd": 3.1548726302769823,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "source": "gt",
+  "splits": [
+    1
+  ],
+  "uncertainty": "paired subjects/videos, stratified by split; conditional on the listed training seeds"
+}

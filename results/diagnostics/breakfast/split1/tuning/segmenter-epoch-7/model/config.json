@@ -1,0 +1,16 @@
+{
+  "bundle": "folds/breakfast/split1/tuning/train.bundle",
+  "bundle_sha256": "ba884b6dba1c5c2f95f129f3fbf615bc6d5f821a6a3f82a3a7738a1d981e4b68",
+  "data_root": "data",
+  "dataset": "breakfast",
+  "device": "cpu",
+  "epochs": 7,
+  "ground_truth_sha256": "1e519d8e4623f88d995c4c948d75b9750a820e919db5d44a500a203fbcf9952a",
+  "lr": 0.0005,
+  "mapping_sha256": "7352004e679ab525bd8e0f0b82c29e64f394f4f5cee4d860dbefd594453c6f6e",
+  "out": "results/diagnostics/breakfast/split1/tuning/segmenter-epoch-7/model",
+  "sample_rate": 1,
+  "save_epochs": [],
+  "seed": 1538574472,
+  "stages": 4
+}

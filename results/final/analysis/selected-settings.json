@@ -1,0 +1,258 @@
+{
+  "50salads": {
+    "1": {
+      "B0": {
+        "epochs": 10,
+        "p": 1.0,
+        "validation_moc": 14.3102125
+      },
+      "B1": {
+        "epochs": 10,
+        "p": 0.5,
+        "validation_moc": 13.6264
+      },
+      "B2": {
+        "epochs": 10,
+        "min_frames": 30,
+        "p": 1.0,
+        "validation_moc": 16.2127
+      },
+      "in_sample": {
+        "epochs": 10,
+        "inherited_from": "proposed",
+        "p": 1.0
+      },
+      "proposed": {
+        "epochs": 10,
+        "p": 1.0,
+        "validation_moc": 16.020287500000002
+      }
+    },
+    "2": {
+      "B0": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 18.0047875
+      },
+      "B1": {
+        "epochs": 20,
+        "p": 0.5,
+        "validation_moc": 23.8897625
+      },
+      "B2": {
+        "epochs": 20,
+        "min_frames": 30,
+        "p": 1.0,
+        "validation_moc": 21.898374999999998
+      },
+      "in_sample": {
+        "epochs": 20,
+        "inherited_from": "proposed",
+        "p": 1.0
+      },
+      "proposed": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 24.791712499999996
+      }
+    },
+    "3": {
+      "B0": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 14.356437499999998
+      },
+      "B1": {
+        "epochs": 20,
+        "p": 0.5,
+        "validation_moc": 19.15875
+      },
+      "B2": {
+        "epochs": 20,
+        "min_frames": 15,
+        "p": 1.0,
+        "validation_moc": 16.832825
+      },
+      "in_sample": {
+        "epochs": 20,
+        "inherited_from": "proposed",
+        "p": 0.5
+      },
+      "proposed": {
+        "epochs": 20,
+        "p": 0.5,
+        "validation_moc": 20.0001375
+      }
+    },
+    "4": {
+      "B0": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 11.1652625
+      },
+      "B1": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 16.608712500000003
+      },
+      "B2": {
+        "epochs": 20,
+        "min_frames": 5,
+        "p": 1.0,
+        "validation_moc": 12.8791125
+      },
+      "in_sample": {
+        "epochs": 20,
+        "inherited_from": "proposed",
+        "p": 1.0
+      },
+      "proposed": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 17.459225
+      }
+    },
+    "5": {
+      "B0": {
+        "epochs": 10,
+        "p": 1.0,
+        "validation_moc": 15.808649999999998
+      },
+      "B1": {
+        "epochs": 10,
+        "p": 1.0,
+        "validation_moc": 10.855112499999999
+      },
+      "B2": {
+        "epochs": 10,
+        "min_frames": 5,
+        "p": 1.0,
+        "validation_moc": 15.808649999999998
+      },
+      "in_sample": {
+        "epochs": 10,
+        "inherited_from": "proposed",
+        "p": 0.5
+      },
+      "proposed": {
+        "epochs": 10,
+        "p": 0.5,
+        "validation_moc": 10.0762125
+      }
+    }
+  },
+  "breakfast": {
+    "1": {
+      "B0": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 5.478225
+      },
+      "B1": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 6.833875
+      },
+      "B2": {
+        "epochs": 20,
+        "min_frames": 30,
+        "p": 1.0,
+        "validation_moc": 7.4304625
+      },
+      "in_sample": {
+        "epochs": 20,
+        "inherited_from": "proposed",
+        "p": 0.5
+      },
+      "proposed": {
+        "epochs": 20,
+        "p": 0.5,
+        "validation_moc": 7.84985
+      }
+    },
+    "2": {
+      "B0": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 5.284924999999999
+      },
+      "B1": {
+        "epochs": 20,
+        "p": 0.5,
+        "validation_moc": 7.168025
+      },
+      "B2": {
+        "epochs": 20,
+        "min_frames": 30,
+        "p": 1.0,
+        "validation_moc": 6.344075
+      },
+      "in_sample": {
+        "epochs": 20,
+        "inherited_from": "proposed",
+        "p": 0.5
+      },
+      "proposed": {
+        "epochs": 20,
+        "p": 0.5,
+        "validation_moc": 7.7435375
+      }
+    },
+    "3": {
+      "B0": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 8.5593375
+      },
+      "B1": {
+        "epochs": 20,
+        "p": 0.5,
+        "validation_moc": 11.09135
+      },
+      "B2": {
+        "epochs": 20,
+        "min_frames": 30,
+        "p": 1.0,
+        "validation_moc": 10.755962499999999
+      },
+      "in_sample": {
+        "epochs": 20,
+        "inherited_from": "proposed",
+        "p": 1.0
+      },
+      "proposed": {
+        "epochs": 20,
+        "p": 1.0,
+        "validation_moc": 12.806025
+      }
+    },
+    "4": {
+      "B0": {
+        "epochs": 10,
+        "p": 1.0,
+        "validation_moc": 7.003875
+      },
+      "B1": {
+        "epochs": 10,
+        "p": 0.5,
+        "validation_moc": 8.90445
+      },
+      "B2": {
+        "epochs": 10,
+        "min_frames": 30,
+        "p": 1.0,
+        "validation_moc": 8.0937
+      },
+      "in_sample": {
+        "epochs": 10,
+        "inherited_from": "proposed",
+        "p": 1.0
+      },
+      "proposed": {
+        "epochs": 10,
+        "p": 1.0,
+        "validation_moc": 12.888412500000001
+      }
+    }
+  }
+}

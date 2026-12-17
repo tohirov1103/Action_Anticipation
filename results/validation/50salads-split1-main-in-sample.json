@@ -1,0 +1,24 @@
+{
+  "completion_sha256": "428dc5875fafcd8eb1cf659571b1429348c570802bfe402b67723c310866f36e",
+  "dataset": "50salads",
+  "export_directory": "labels/50salads/in_sample_cuts/split1",
+  "jobs": [
+    {
+      "bundle": "/home/hikmatillo/Documents/Hikmatillo/AI_PROJECTS/Action_Anticipation/data/50salads/splits/train.split1.bundle",
+      "model_sha256": "67481c274716237dd1ddd1644d3d35be7f62942ed744852c465ad63cbf39c2d7",
+      "prefixes": 7495,
+      "replay": {
+        "frames": 4589,
+        "video": "rgb-06-1"
+      },
+      "training_inputs_fingerprinted": false,
+      "videos": 40
+    }
+  ],
+  "kind": "in_sample",
+  "n_iterations": 10,
+  "n_prefixes": 7495,
+  "n_videos": 40,
+  "phase": "main",
+  "split": 1
+}

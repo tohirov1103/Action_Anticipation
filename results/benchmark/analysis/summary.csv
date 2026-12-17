@@ -1,0 +1,11 @@
+dataset,method,obs_source,splits,n_seeds,mean_moc,sd_moc
+50salads,B0,gt,1,1,15.71135,
+50salads,B0,mstcn,1,1,12.4173875,
+50salads,B1,gt,1,1,17.47345,
+50salads,B1,mstcn,1,1,15.2013,
+50salads,B2,gt,1,1,15.71135,
+50salads,B2,mstcn,1,1,10.997875,
+50salads,in_sample,gt,1,1,17.633925,
+50salads,in_sample,mstcn,1,1,13.8802625,
+50salads,proposed,gt,1,1,21.5259,
+50salads,proposed,mstcn,1,1,16.972074999999997,
